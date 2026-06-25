@@ -1,0 +1,52 @@
+%% Diagrama 5: Clases — Módulo Provenance (Kotlin)
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+classDiagram
+    class ProvenanceBlock {
+        +Long index
+        +Long timestamp
+        +String imageHash
+        +String prediction
+        +String deviceId
+        +String previousHash
+        +canonicalJson() String
+        +calculateHash() String
+        +sign() ByteArray
+    }
+
+    class DeviceKeyManager {
+        -String ALIAS
+        +getOrCreateKey() KeyPair
+        +exportPublicKey() ByteArray
+        +signData(data ByteArray) ByteArray
+    }
+
+    class ChainValidator {
+        +verifyChain(blocks List) Boolean
+        +verifySingle(block) Boolean
+        +detectAlteration(blocks) List
+    }
+
+    class FhirExporter {
+        +toFhirProvenance(block, sig) String
+        +toFhirBundle(blocks) String
+    }
+
+    class MerkleBuilder {
+        +buildRoot(blocks) String
+        +buildTree(blocks) MerkleTree
+    }
+
+    class ProvenanceRepository {
+        -SQLiteDatabase db
+        +insert(block, signature) Long
+        +getAll() List
+        +getPendingSync() List
+        +markSynced(ids List)
+    }
+
+    ProvenanceBlock --> DeviceKeyManager : usa
+    ChainValidator --> ProvenanceBlock : valida
+    FhirExporter --> ProvenanceBlock : exporta
+    MerkleBuilder --> ProvenanceBlock : agrega
+    ProvenanceRepository --> ProvenanceBlock : persiste

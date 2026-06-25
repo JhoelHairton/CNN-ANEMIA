@@ -1,0 +1,165 @@
+# =====================
+# Python
+# =====================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.installed.cfg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# =====================
+# ML artefactos
+# Usar Git LFS para modelos versionados.
+# Datasets NO se commitean (solo SHA-256 y partition.json)
+# =====================
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+!data/raw/cp-anemic/
+data/raw/cp-anemic/*
+!data/raw/cp-anemic/metadata.csv
+!data/raw/cp-anemic/manifest.json
+!data/raw/cp-anemic/README.md
+data/raw/cp-anemic/images/
+
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/partition.json
+!data/processed/preprocessing_summary.json
+!data/processed/metadata_contract.json
+!data/processed/provenance_contract.json
+
+# Carpeta original descargada (NO commitear; se usa solo para la ingesta inicial)
+CP-AnemiC dataset/
+"CP-AnemiC dataset"/
+results/checkpoints/
+results/figures/*.png
+results/figures/*.svg
+results/figures/**/*.png
+results/figures/**/*.svg
+results/reports/*.pdf
+logs/
+runs/
+wandb/
+
+# Modelos: van por Git LFS (ver .gitattributes)
+# Aqui solo excluimos backups
+models/backup/
+models/*.bak
+
+# =====================
+# Android
+# =====================
+android-app/build/
+android-app/.gradle/
+android-app/.idea/
+android-app/local.properties
+android-app/captures/
+android-app/*.iml
+android-app/app/release/
+android-app/app/build/
+*.apk
+*.aab
+
+# =====================
+# Credenciales - CRITICO bajo Ley 29733
+# =====================
+*.env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.kdbx
+secrets/
+firebase-service-account*.json
+google-services.json
+service-account*.json
+
+# =====================
+# IDE
+# =====================
+.vscode/
+!.vscode/settings.json.example
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# =====================
+# Obsidian (vault personal)
+# =====================
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# =====================
+# Frontend
+# =====================
+dashboard/frontend/node_modules/
+dashboard/frontend/build/
+dashboard/frontend/.next/
+dashboard/frontend/.nuxt/
+dashboard/frontend/dist/
+# package-lock.json SI se versiona: habilita `npm ci` reproducible en Dockerfile y CI
+# (no lo ignoramos; ver dashboard/frontend/Dockerfile).
+*.log
+
+# =====================
+# Docker (no commitear overrides locales)
+# =====================
+docker-compose.override.yml
+.dockerignore.local
+
+# =====================
+# UML rendered images (codigo .mmd es fuente; PNGs son artefactos)
+# =====================
+docs/uml/*.png
+docs/uml/*.svg
+docs/uml/*.pdf
+
+# =====================
+# SO
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# =====================
+# Temporales del repo
+# =====================
+*.tmp
+*.bak
+*.orig
+*.rej

@@ -1,0 +1,127 @@
+{
+  "_comment": "Vectores dorados de canonicalizacion (A3). Generados por src.provenance.canonical (NO escritos a mano). El lado Kotlin (android-app/.../provenance/Canonical.kt) DEBE reproducir canonical_json/canonical_bytes_hex/sha256 identicos como test instrumentado. Claves ASCII a proposito (orden code-point == UTF-16). Regenerar con tests/test_canonical_parity.py::regenerate si cambia el contrato.",
+  "contract": {
+    "rule": "json.dumps(obj, sort_keys=True, separators=(',',':'), ensure_ascii=False).encode('utf-8')",
+    "no_floats": true,
+    "sha256": "sha256(canonical_bytes) hex minusculas"
+  },
+  "cases": [
+    {
+      "name": "sorted_keys",
+      "description": "Claves ordenadas lexicograficamente, sin espacios",
+      "obj": {
+        "b": 1,
+        "a": 2,
+        "c": 3
+      },
+      "canonical_json": "{\"a\":2,\"b\":1,\"c\":3}",
+      "canonical_bytes_hex": "7b2261223a322c2262223a312c2263223a337d",
+      "sha256": "e145110e712e3ed0a6b233551b27a90aa39b4c93ed67e111ba2002d16e5ed1fa"
+    },
+    {
+      "name": "primitives",
+      "description": "int / bool / null / string (NUNCA float)",
+      "obj": {
+        "n": 42,
+        "flag": true,
+        "off": false,
+        "empty": null,
+        "s": "texto"
+      },
+      "canonical_json": "{\"empty\":null,\"flag\":true,\"n\":42,\"off\":false,\"s\":\"texto\"}",
+      "canonical_bytes_hex": "7b22656d707479223a6e756c6c2c22666c6167223a747275652c226e223a34322c226f6666223a66616c73652c2273223a22746578746f227d",
+      "sha256": "64128ba9b10c028e6eaee41763eb8154c8a183bea04f42820b8908b25ba47bbf"
+    },
+    {
+      "name": "non_ascii_values",
+      "description": "Acentos, ñ y CJK en valores (ensure_ascii=False)",
+      "obj": {
+        "nombre": "Niña Pérez Ñoño",
+        "saludo": "你好",
+        "nota": "anemia conjuntival"
+      },
+      "canonical_json": "{\"nombre\":\"Niña Pérez Ñoño\",\"nota\":\"anemia conjuntival\",\"saludo\":\"你好\"}",
+      "canonical_bytes_hex": "7b226e6f6d627265223a224e69c3b1612050c3a972657a20c3916fc3b16f222c226e6f7461223a22616e656d696120636f6e6a756e746976616c222c2273616c75646f223a22e4bda0e5a5bd227d",
+      "sha256": "2e4ef0dbe841f96c44c0e4b1151661860f7563ee03d995ec6976078d5aaa7c22"
+    },
+    {
+      "name": "spaces_and_slash",
+      "description": "Espacios internos preservados; '/' literal (no \\/)",
+      "obj": {
+        "path": "a/b/c",
+        "frase": "con  espacios   multiples",
+        "url": "http://x/y"
+      },
+      "canonical_json": "{\"frase\":\"con  espacios   multiples\",\"path\":\"a/b/c\",\"url\":\"http://x/y\"}",
+      "canonical_bytes_hex": "7b226672617365223a22636f6e20206573706163696f732020206d756c7469706c6573222c2270617468223a22612f622f63222c2275726c223a22687474703a2f2f782f79227d",
+      "sha256": "a37955d2e615956ac03340e3676548596211766ca9b58c0da3c494effda864b2"
+    },
+    {
+      "name": "control_chars",
+      "description": "Escapes \n \r \t \b \f y \u0001 para <0x20",
+      "obj": {
+        "ctl": "a\nb\tc\rd\be\ff",
+        "low": "x\u0001y",
+        "quote": "comillas \" y barra \\"
+      },
+      "canonical_json": "{\"ctl\":\"a\\nb\\tc\\rd\\be\\ff\",\"low\":\"x\\u0001y\",\"quote\":\"comillas \\\" y barra \\\\\"}",
+      "canonical_bytes_hex": "7b2263746c223a22615c6e625c74635c72645c62655c6666222c226c6f77223a22785c753030303179222c2271756f7465223a22636f6d696c6c6173205c222079206261727261205c5c227d",
+      "sha256": "13387e96fc2f2e4d5b850bd2ce03fd3c3861d9b8485be1eb2557aad2d635ce98"
+    },
+    {
+      "name": "nested",
+      "description": "Dicts y listas anidadas",
+      "obj": {
+        "outer": {
+          "z": [
+            1,
+            2,
+            {
+              "k": "v"
+            }
+          ],
+          "a": null
+        },
+        "list": [
+          "x",
+          "y"
+        ]
+      },
+      "canonical_json": "{\"list\":[\"x\",\"y\"],\"outer\":{\"a\":null,\"z\":[1,2,{\"k\":\"v\"}]}}",
+      "canonical_bytes_hex": "7b226c697374223a5b2278222c2279225d2c226f75746572223a7b2261223a6e756c6c2c227a223a5b312c322c7b226b223a2276227d5d7d7d",
+      "sha256": "e1858f7548129642510ffade84d1a50372618a3a15049c3e34a159a25d3b8fb9"
+    },
+    {
+      "name": "decimal_as_string",
+      "description": "Probabilidad como string fijo de 6 decimales",
+      "obj": {
+        "probability": "0.942600",
+        "threshold": "0.500000"
+      },
+      "canonical_json": "{\"probability\":\"0.942600\",\"threshold\":\"0.500000\"}",
+      "canonical_bytes_hex": "7b2270726f626162696c697479223a22302e393432363030222c227468726573686f6c64223a22302e353030303030227d",
+      "sha256": "1f4e3828aaa88fc14b08f6e69542b7cb5c34c8e8fc032cecb8b68db83a47c34f"
+    },
+    {
+      "name": "block_message_genesis",
+      "description": "Mensaje canonico de un bloque genesis real (== block_message del modulo chain)",
+      "obj": {
+        "index": 0,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "record": {
+          "record_id": "11111111-1111-4111-8111-111111111111",
+          "device_id": "device-001",
+          "timestamp": "2026-05-30T00:00:00Z",
+          "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "model_id": "mobilenet_v3_small_rgb_int8",
+          "model_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "prediction": "anemia",
+          "probability": "0.942600"
+        }
+      },
+      "canonical_json": "{\"index\":0,\"prev_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"record\":{\"device_id\":\"device-001\",\"image_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"model_id\":\"mobilenet_v3_small_rgb_int8\",\"model_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"prediction\":\"anemia\",\"probability\":\"0.942600\",\"record_id\":\"11111111-1111-4111-8111-111111111111\",\"timestamp\":\"2026-05-30T00:00:00Z\"}}",
+      "canonical_bytes_hex": "7b22696e646578223a302c22707265765f68617368223a2230303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030222c227265636f7264223a7b226465766963655f6964223a226465766963652d303031222c22696d6167655f736861323536223a2261616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161222c226d6f64656c5f6964223a226d6f62696c656e65745f76335f736d616c6c5f7267625f696e7438222c226d6f64656c5f736861323536223a2262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262222c2270726564696374696f6e223a22616e656d6961222c2270726f626162696c697479223a22302e393432363030222c227265636f72645f6964223a2231313131313131312d313131312d343131312d383131312d313131313131313131313131222c2274696d657374616d70223a22323032362d30352d33305430303a30303a30305a227d7d",
+      "sha256": "a98cf1a3be42c2134cfd24c06fe2458521b12bade8816a412ea893dbae4232d6"
+    }
+  ]
+}

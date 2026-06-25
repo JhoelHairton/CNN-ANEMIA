@@ -1,0 +1,80 @@
+{
+  "run_name": "efficientnet_v2b0_rgb",
+  "arch": "efficientnet_v2b0",
+  "color_space": "rgb",
+  "seed": 42,
+  "params": {
+    "total": 5920593,
+    "trainable": 5799377,
+    "non_trainable": 121216
+  },
+  "best_val_auc": 0.8851190209388733,
+  "best_epoch": 11,
+  "quantization": {
+    "fp32": {
+      "size_mb": 22.342124938964844,
+      "io": "float32"
+    },
+    "fp16": {
+      "size_mb": 11.254291534423828,
+      "io": "float32"
+    },
+    "int8": {
+      "size_mb": 6.805793762207031,
+      "io": "uint8"
+    }
+  },
+  "test_metrics": [
+    {
+      "model_name": "efficientnet_v2b0_rgb",
+      "quant_level": "fp32",
+      "size_mb": 22.342,
+      "accuracy": 0.7255,
+      "f1": 0.7879,
+      "auc": 0.8437,
+      "latency_ms_mean": 18.757,
+      "latency_ms_std": 0.872,
+      "latency_ms_p95": 20.167,
+      "confusion": {
+        "tn": 22,
+        "fp": 16,
+        "fn": 12,
+        "tp": 52
+      }
+    },
+    {
+      "model_name": "efficientnet_v2b0_rgb",
+      "quant_level": "fp16",
+      "size_mb": 11.254,
+      "accuracy": 0.7255,
+      "f1": 0.7879,
+      "auc": 0.8437,
+      "latency_ms_mean": 18.665,
+      "latency_ms_std": 1.578,
+      "latency_ms_p95": 21.345,
+      "confusion": {
+        "tn": 22,
+        "fp": 16,
+        "fn": 12,
+        "tp": 52
+      }
+    },
+    {
+      "model_name": "efficientnet_v2b0_rgb",
+      "quant_level": "int8",
+      "size_mb": 6.806,
+      "accuracy": 0.7255,
+      "f1": 0.8028,
+      "auc": 0.7948,
+      "latency_ms_mean": 29.282,
+      "latency_ms_std": 2.742,
+      "latency_ms_p95": 34.785,
+      "confusion": {
+        "tn": 17,
+        "fp": 21,
+        "fn": 7,
+        "tp": 57
+      }
+    }
+  ]
+}

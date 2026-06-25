@@ -1,0 +1,143 @@
+{
+  "objetivo": "OE8: validacion cruzada estratificada K-fold (conjunto de desarrollo)",
+  "arch": "mobilenet_v3_small",
+  "color_space": "rgb",
+  "n_splits": 5,
+  "seed": 42,
+  "stratify_by": [
+    "anemia",
+    "age_bin",
+    "gender"
+  ],
+  "shuffle": true,
+  "random_state": 42,
+  "dev_set_size": 576,
+  "test_holdout_size": 102,
+  "test_holdout_touched": false,
+  "threshold_policy": "fixed_0.5",
+  "per_fold": [
+    {
+      "accuracy": 0.7845,
+      "auc": 0.8649,
+      "f1": 0.8201,
+      "precision": 0.8143,
+      "recall": 0.8261,
+      "threshold": 0.5,
+      "fold": 1,
+      "best_val_auc_es": 0.8663
+    },
+    {
+      "accuracy": 0.8696,
+      "auc": 0.9118,
+      "f1": 0.8905,
+      "precision": 0.8971,
+      "recall": 0.8841,
+      "threshold": 0.5,
+      "fold": 2,
+      "best_val_auc_es": 0.9071
+    },
+    {
+      "accuracy": 0.8696,
+      "auc": 0.8951,
+      "f1": 0.8966,
+      "precision": 0.8667,
+      "recall": 0.9286,
+      "threshold": 0.5,
+      "fold": 3,
+      "best_val_auc_es": 0.9037
+    },
+    {
+      "accuracy": 0.8,
+      "auc": 0.8851,
+      "f1": 0.8369,
+      "precision": 0.831,
+      "recall": 0.8429,
+      "threshold": 0.5,
+      "fold": 4,
+      "best_val_auc_es": 0.8794
+    },
+    {
+      "accuracy": 0.8087,
+      "auc": 0.9001,
+      "f1": 0.8406,
+      "precision": 0.8406,
+      "recall": 0.8406,
+      "threshold": 0.5,
+      "fold": 5,
+      "best_val_auc_es": 0.8954
+    }
+  ],
+  "aggregate_mean_std": {
+    "accuracy": {
+      "mean": 0.8265,
+      "std": 0.0403,
+      "min": 0.7845,
+      "max": 0.8696,
+      "n_folds": 5,
+      "values": [
+        0.7845,
+        0.8696,
+        0.8696,
+        0.8,
+        0.8087
+      ]
+    },
+    "auc": {
+      "mean": 0.8914,
+      "std": 0.0177,
+      "min": 0.8649,
+      "max": 0.9118,
+      "n_folds": 5,
+      "values": [
+        0.8649,
+        0.9118,
+        0.8951,
+        0.8851,
+        0.9001
+      ]
+    },
+    "f1": {
+      "mean": 0.8569,
+      "std": 0.0344,
+      "min": 0.8201,
+      "max": 0.8966,
+      "n_folds": 5,
+      "values": [
+        0.8201,
+        0.8905,
+        0.8966,
+        0.8369,
+        0.8406
+      ]
+    },
+    "precision": {
+      "mean": 0.8499,
+      "std": 0.0325,
+      "min": 0.8143,
+      "max": 0.8971,
+      "n_folds": 5,
+      "values": [
+        0.8143,
+        0.8971,
+        0.8667,
+        0.831,
+        0.8406
+      ]
+    },
+    "recall": {
+      "mean": 0.8645,
+      "std": 0.0418,
+      "min": 0.8261,
+      "max": 0.9286,
+      "n_folds": 5,
+      "values": [
+        0.8261,
+        0.8841,
+        0.9286,
+        0.8429,
+        0.8406
+      ]
+    }
+  },
+  "note": "Metricas REALES de la corrida de validacion cruzada (cada fold se entrena de verdad antes de evaluar); reportadas como media +/- DE sobre los folds. El test holdout (partition.json['test']) se mantiene reservado y NO se uso en la CV. Generado por 'python -m src.evaluation.run --cv'."
+}

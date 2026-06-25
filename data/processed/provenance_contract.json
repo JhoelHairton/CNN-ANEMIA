@@ -1,0 +1,14 @@
+{
+  "signature_algorithm": "ECDSA",
+  "curve": "secp256r1 (NIST P-256)",
+  "hash": "SHA-256",
+  "android_algorithm": "SHA256withECDSA",
+  "signature_encoding": "DER (ASN.1 SEQUENCE r,s), almacenado en hex",
+  "public_key_format": "X.509 SubjectPublicKeyInfo (PEM)",
+  "canonicalization": "json sort_keys=True, separators=(',',':'), ensure_ascii=False, UTF-8; PROHIBIDO float (probabilidad como string de 6 decimales)",
+  "block_message": "canonical({'index','prev_hash','record'})",
+  "block_hash": "SHA-256(block_message) en hex",
+  "genesis_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "fhir": "Provenance R4; signature.type OID 1.2.840.10045.4.3.2 (ecdsa-with-SHA256)",
+  "note": "La clave privada vive en el TEE (Android Keystore); el servidor solo guarda la publica (ADR 0004)."
+}

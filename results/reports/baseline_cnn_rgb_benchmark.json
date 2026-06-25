@@ -1,0 +1,80 @@
+{
+  "run_name": "baseline_cnn_rgb",
+  "arch": "baseline_cnn",
+  "color_space": "rgb",
+  "seed": 42,
+  "params": {
+    "total": 94049,
+    "trainable": 93601,
+    "non_trainable": 448
+  },
+  "best_val_auc": 0.5488095879554749,
+  "best_epoch": 6,
+  "quantization": {
+    "fp32": {
+      "size_mb": 0.35977935791015625,
+      "io": "float32"
+    },
+    "fp16": {
+      "size_mb": 0.18290328979492188,
+      "io": "float32"
+    },
+    "int8": {
+      "size_mb": 0.09926605224609375,
+      "io": "uint8"
+    }
+  },
+  "test_metrics": [
+    {
+      "model_name": "baseline_cnn_rgb",
+      "quant_level": "fp32",
+      "size_mb": 0.36,
+      "accuracy": 0.3725,
+      "f1": 0.0,
+      "auc": 0.5909,
+      "latency_ms_mean": 32.34,
+      "latency_ms_std": 5.568,
+      "latency_ms_p95": 41.029,
+      "confusion": {
+        "tn": 38,
+        "fp": 0,
+        "fn": 64,
+        "tp": 0
+      }
+    },
+    {
+      "model_name": "baseline_cnn_rgb",
+      "quant_level": "fp16",
+      "size_mb": 0.183,
+      "accuracy": 0.3725,
+      "f1": 0.0,
+      "auc": 0.5905,
+      "latency_ms_mean": 27.764,
+      "latency_ms_std": 4.257,
+      "latency_ms_p95": 34.695,
+      "confusion": {
+        "tn": 38,
+        "fp": 0,
+        "fn": 64,
+        "tp": 0
+      }
+    },
+    {
+      "model_name": "baseline_cnn_rgb",
+      "quant_level": "int8",
+      "size_mb": 0.099,
+      "accuracy": 0.3725,
+      "f1": 0.0,
+      "auc": 0.5436,
+      "latency_ms_mean": 25.946,
+      "latency_ms_std": 6.349,
+      "latency_ms_p95": 35.796,
+      "confusion": {
+        "tn": 38,
+        "fp": 0,
+        "fn": 64,
+        "tp": 0
+      }
+    }
+  ]
+}

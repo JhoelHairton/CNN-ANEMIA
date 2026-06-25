@@ -1,0 +1,329 @@
+{
+  "objetivo": "OE8: evaluacion consolidada y estadistica formal de hipotesis",
+  "n_test": 102.0,
+  "dimension_1_discriminacion": {
+    "H1_colorspace": {
+      "hypothesis": "H1: el espacio de color afecta la clasificacion",
+      "models": {
+        "rgb": {
+          "accuracy": 0.7843,
+          "auc": 0.8191,
+          "f1": 0.8382
+        },
+        "hsv": {
+          "accuracy": 0.7941,
+          "auc": 0.8754,
+          "f1": 0.8372
+        },
+        "lab": {
+          "accuracy": 0.7255,
+          "auc": 0.8294,
+          "f1": 0.7846
+        }
+      },
+      "cochran_q": {
+        "statistic": 2.6875,
+        "pvalue": 0.2609,
+        "significant": false
+      },
+      "mcnemar_pairwise_holm": [
+        {
+          "comparison": "rgb vs hsv",
+          "discordance_a_better": 10,
+          "discordance_b_better": 11,
+          "pvalue_raw": 1.0,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        },
+        {
+          "comparison": "rgb vs lab",
+          "discordance_a_better": 12,
+          "discordance_b_better": 6,
+          "pvalue_raw": 0.2379,
+          "pvalue_holm": 0.6886,
+          "significant_holm": false
+        },
+        {
+          "comparison": "hsv vs lab",
+          "discordance_a_better": 16,
+          "discordance_b_better": 9,
+          "pvalue_raw": 0.2295,
+          "pvalue_holm": 0.6886,
+          "significant_holm": false
+        }
+      ],
+      "power_analysis": {
+        "n_total": 102.0,
+        "n_discordant_expected": 30.6,
+        "alpha": 0.05,
+        "power": 0.8,
+        "min_detectable_discordance_prop": 0.745,
+        "note": "Con n=102 y ~31 discordancias esperadas, McNemar detecta con potencia 0.8 solo si el mejor modelo gana >=74% de las discordancias. Diferencias pequenas pueden NO ser significativas (PPI limitaciones)."
+      },
+      "conclusion": "Mejor AUC con HSV (0.8754), pero las diferencias NO son estadisticamente significativas (Cochran Q p=0.2609; McNemar/Holm n.s.) con n=102: resultado coherente con el limite de potencia del dataset."
+    },
+    "H2_quantization": {
+      "per_run": {
+        "baseline_cnn_rgb": {
+          "fp32": {
+            "auc": 0.5909,
+            "size_mb": 0.36,
+            "latency_ms": 32.34,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "fp16": {
+            "auc": 0.5905,
+            "size_mb": 0.183,
+            "latency_ms": 27.764,
+            "delta_auc_vs_fp32": -0.0004
+          },
+          "int8": {
+            "auc": 0.5436,
+            "size_mb": 0.099,
+            "latency_ms": 25.946,
+            "delta_auc_vs_fp32": -0.0473
+          }
+        },
+        "efficientnet_v2b0_rgb": {
+          "fp32": {
+            "auc": 0.8437,
+            "size_mb": 22.342,
+            "latency_ms": 18.757,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "fp16": {
+            "auc": 0.8437,
+            "size_mb": 11.254,
+            "latency_ms": 18.665,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "int8": {
+            "auc": 0.7948,
+            "size_mb": 6.806,
+            "latency_ms": 29.282,
+            "delta_auc_vs_fp32": -0.0489
+          }
+        },
+        "mobilenet_v3_small_hsv": {
+          "fp32": {
+            "auc": 0.8754,
+            "size_mb": 3.575,
+            "latency_ms": 1.244,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "fp16": {
+            "auc": 0.875,
+            "size_mb": 1.841,
+            "latency_ms": 1.23,
+            "delta_auc_vs_fp32": -0.0004
+          },
+          "int8": {
+            "auc": 0.7241,
+            "size_mb": 1.176,
+            "latency_ms": 6.332,
+            "delta_auc_vs_fp32": -0.1513
+          }
+        },
+        "mobilenet_v3_small_lab": {
+          "fp32": {
+            "auc": 0.8294,
+            "size_mb": 3.575,
+            "latency_ms": 2.463,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "fp16": {
+            "auc": 0.8281,
+            "size_mb": 1.841,
+            "latency_ms": 1.452,
+            "delta_auc_vs_fp32": -0.0013
+          },
+          "int8": {
+            "auc": 0.6079,
+            "size_mb": 1.176,
+            "latency_ms": 19.368,
+            "delta_auc_vs_fp32": -0.2215
+          }
+        },
+        "mobilenet_v3_small_rgb": {
+          "fp32": {
+            "auc": 0.8191,
+            "size_mb": 3.575,
+            "latency_ms": 1.407,
+            "delta_auc_vs_fp32": 0.0
+          },
+          "fp16": {
+            "auc": 0.8187,
+            "size_mb": 1.841,
+            "latency_ms": 1.26,
+            "delta_auc_vs_fp32": -0.0004
+          },
+          "int8": {
+            "auc": 0.6303,
+            "size_mb": 1.176,
+            "latency_ms": 5.361,
+            "delta_auc_vs_fp32": -0.1888
+          }
+        }
+      },
+      "findings": [
+        "baseline_cnn_rgb: FP16 dAUC=-0.0004 (preserva), INT8 dAUC=-0.0473",
+        "efficientnet_v2b0_rgb: FP16 dAUC=+0.0000 (preserva), INT8 dAUC=-0.0489",
+        "mobilenet_v3_small_hsv: FP16 dAUC=-0.0004 (preserva), INT8 dAUC=-0.1513",
+        "mobilenet_v3_small_lab: FP16 dAUC=-0.0013 (preserva), INT8 dAUC=-0.2215",
+        "mobilenet_v3_small_rgb: FP16 dAUC=-0.0004 (preserva), INT8 dAUC=-0.1888"
+      ]
+    },
+    "H3_fusion": {
+      "configs": {
+        "A0": {
+          "test_auc": 0.8129,
+          "test_f1": 0.8201
+        },
+        "A1": {
+          "test_auc": 0.8388,
+          "test_f1": 0.8296
+        },
+        "A2": {
+          "test_auc": 0.8199,
+          "test_f1": 0.8261
+        },
+        "A3": {
+          "test_auc": 0.8396,
+          "test_f1": 0.8296
+        }
+      },
+      "mcnemar": [
+        {
+          "comparison": "A0 vs A1",
+          "discordance_a_better": 7,
+          "discordance_b_better": 9,
+          "pvalue_raw": 0.8036,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        },
+        {
+          "comparison": "A0 vs A2",
+          "discordance_a_better": 7,
+          "discordance_b_better": 8,
+          "pvalue_raw": 1.0,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        },
+        {
+          "comparison": "A0 vs A3",
+          "discordance_a_better": 7,
+          "discordance_b_better": 9,
+          "pvalue_raw": 0.8036,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        },
+        {
+          "comparison": "A1 vs A3",
+          "discordance_a_better": 4,
+          "discordance_b_better": 4,
+          "pvalue_raw": 1.0,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        },
+        {
+          "comparison": "A2 vs A3",
+          "discordance_a_better": 4,
+          "discordance_b_better": 5,
+          "pvalue_raw": 1.0,
+          "pvalue_holm": 1.0,
+          "significant_holm": false
+        }
+      ],
+      "conclusion": "Tendencia a favor de fusion (edad), NO significativa (Holm); ver OE3."
+    }
+  },
+  "dimension_2_eficiencia": {
+    "baseline_cnn_rgb": {
+      "params_total": 94049,
+      "fp16_size_mb": 0.183,
+      "fp16_latency_ms": 27.764,
+      "int8_size_mb": 0.099
+    },
+    "efficientnet_v2b0_rgb": {
+      "params_total": 5920593,
+      "fp16_size_mb": 11.254,
+      "fp16_latency_ms": 18.665,
+      "int8_size_mb": 6.806
+    },
+    "mobilenet_v3_small_hsv": {
+      "params_total": 939697,
+      "fp16_size_mb": 1.841,
+      "fp16_latency_ms": 1.23,
+      "int8_size_mb": 1.176
+    },
+    "mobilenet_v3_small_lab": {
+      "params_total": 939697,
+      "fp16_size_mb": 1.841,
+      "fp16_latency_ms": 1.452,
+      "int8_size_mb": 1.176
+    },
+    "mobilenet_v3_small_rgb": {
+      "params_total": 939697,
+      "fp16_size_mb": 1.841,
+      "fp16_latency_ms": 1.26,
+      "int8_size_mb": 1.176
+    }
+  },
+  "dimension_3_explicabilidad": {
+    "cam_faithfulness": {
+      "hirescam": {
+        "deletion_auc_mean": 0.477,
+        "insertion_auc_mean": 0.4203,
+        "sparseness_gini_mean": 0.3598
+      },
+      "gradcam": {
+        "deletion_auc_mean": 0.4769,
+        "insertion_auc_mean": 0.4201,
+        "sparseness_gini_mean": 0.3598
+      }
+    },
+    "ig_metadata": {
+      "importance_mean_abs": {
+        "edad": 0.014196918345987797,
+        "genero": 0.01110035553574562
+      },
+      "concordance_with_ablation": true,
+      "completeness_error_mean": 7.8e-05
+    },
+    "note": "HiResCAM==Grad-CAM en ultima capa (GAP->Dense); IG concuerda con ablacion (edad>genero)."
+  },
+  "dimension_4_integridad": {
+    "provenance_demo": {
+      "chain_valid": true,
+      "tamper_detected": true,
+      "non_repudiation": true
+    },
+    "backend": {
+      "endpoints": [
+        "/healthz",
+        "/readyz",
+        "/version",
+        "/api/devices",
+        "/api/provenance",
+        "/api/provenance/{device_id}",
+        "/api/provenance/{device_id}/verify",
+        "/api/provenance/{device_id}/{index}/fhir",
+        "/api/stats"
+      ],
+      "smoke_http": {
+        "enroll": "201",
+        "submit_b0_b1_b2": "201 accepted (persistido en Postgres)",
+        "get_chain": "3 bloques",
+        "verify": "valid=true, errors=[]",
+        "tamper_submit": "422 hash_mismatch (rechazado sobre HTTP)",
+        "fhir": "Provenance R4",
+        "readyz": "ok (Postgres conectado)"
+      }
+    }
+  },
+  "dimension_5_usabilidad": {
+    "status": "PENDIENTE",
+    "note": "SUS (n>=12 sujetos humanos, Salamanca-Hervas 2020). No es codigo; requiere estudio de campo."
+  },
+  "recomendacion_despliegue": "Edge: MobileNetV3-small en FP16 (~1.84 MB, ~1.3 ms) \u2014 preserva el AUC, mientras que INT8 degrada fuerte en esta arquitectura (ver H2). Mejor discriminacion global: HSV. EfficientNetV2B0 ofrece AUC similar con INT8 mas estable pero ~6x el tamano."
+}

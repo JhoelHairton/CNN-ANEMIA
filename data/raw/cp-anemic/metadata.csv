@@ -1,0 +1,711 @@
+image_path,image_id,hb,age_months,gender,anemia,severity,hospital,region,country
+images/Image_001.png,Image_001,9.8,6,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_002.png,Image_002,9.9,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_003.png,Image_003,11.1,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_004.png,Image_004,12.5,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_005.png,Image_005,9.9,24,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_006.png,Image_006,12.5,24,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_007.png,Image_007,9.9,48,F,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_008.png,Image_008,12.5,48,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_009.png,Image_009,9.9,36,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_010.png,Image_010,9.9,36,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_011.png,Image_011,12.4,60,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_012.png,Image_012,12.5,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_013.png,Image_013,9.9,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_014.png,Image_014,12.4,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_015.png,Image_015,9.9,60,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_016.png,Image_016,9.9,24,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_017.png,Image_017,9.9,24,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_018.png,Image_018,10.93,48,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_019.png,Image_019,10.9,48,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_020.png,Image_020,11.3,48,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_021.png,Image_021,10.9,36,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_022.png,Image_022,10.74,48,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_023.png,Image_023,12.9,60,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_024.png,Image_024,12.9,60,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_025.png,Image_025,10.2,24,M,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_026.png,Image_026,10.2,48,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_027.png,Image_027,12.9,48,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_028.png,Image_028,12.9,60,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_029.png,Image_029,10.2,12,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_030.png,Image_030,7.9,60,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_031.png,Image_031,6.9,48,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_032.png,Image_032,8.1,12,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_033.png,Image_033,8.1,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_034.png,Image_034,8.2,12,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_035.png,Image_035,8.2,12,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_036.png,Image_036,8.2,60,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_037.png,Image_037,8.2,48,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_038.png,Image_038,8.2,12,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_039.png,Image_039,8.2,36,M,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_040.png,Image_040,8.3,12,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_041.png,Image_041,8.3,12,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_042.png,Image_042,8.3,24,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_043.png,Image_043,8.3,12,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_044.png,Image_044,8.3,24,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_045.png,Image_045,8.3,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_046.png,Image_046,8.3,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_047.png,Image_047,8.3,9,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_048.png,Image_048,8.3,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_049.png,Image_049,8.3,24,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_050.png,Image_050,8.4,24,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_051.png,Image_051,8.5,48,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_052.png,Image_052,8.5,24,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_053.png,Image_053,8.5,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_054.png,Image_054,8.5,12,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_055.png,Image_055,8.5,24,F,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_056.png,Image_056,8.6,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_057.png,Image_057,8.6,24,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_058.png,Image_058,11.9,36,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_059.png,Image_059,11.9,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_060.png,Image_060,11.9,36,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_061.png,Image_061,11.9,24,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_062.png,Image_062,12.4,24,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_063.png,Image_063,12.4,60,F,0,Non-Anemic,SDA Hospital,Bono,Ghana
+images/Image_064.png,Image_064,12.7,12,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_065.png,Image_065,12.7,12,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_066.png,Image_066,10.1,48,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_067.png,Image_067,12.4,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_068.png,Image_068,7.1,36,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_069.png,Image_069,8.0,24,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_070.png,Image_070,11.9,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_071.png,Image_071,12.4,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_072.png,Image_072,11.2,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_073.png,Image_073,14.2,60,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_074.png,Image_074,9.7,60,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_075.png,Image_075,11.1,60,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_076.png,Image_076,9.7,24,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_077.png,Image_077,9.7,48,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_078.png,Image_078,9.7,12,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_079.png,Image_079,9.7,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_080.png,Image_080,10.1,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_081.png,Image_081,11.0,36,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_082.png,Image_082,10.1,48,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_083.png,Image_083,10.1,36,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_084.png,Image_084,10.3,48,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_085.png,Image_085,10.1,12,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_086.png,Image_086,10.9,24,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_087.png,Image_087,10.7,60,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_088.png,Image_088,13.0,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_089.png,Image_089,10.7,24,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_090.png,Image_090,13.0,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_091.png,Image_091,10.7,24,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_092.png,Image_092,10.7,60,M,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_093.png,Image_093,10.2,36,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_094.png,Image_094,10.2,60,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_095.png,Image_095,12.9,36,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_096.png,Image_096,12.9,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_097.png,Image_097,12.9,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_098.png,Image_098,12.9,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_099.png,Image_099,10.2,24,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_100.png,Image_100,12.9,36,M,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_101.png,Image_101,10.2,24,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_102.png,Image_102,10.2,12,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_103.png,Image_103,12.9,60,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_104.png,Image_104,10.2,36,M,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_105.png,Image_105,10.3,36,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_106.png,Image_106,12.9,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_107.png,Image_107,12.9,36,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_108.png,Image_108,12.9,36,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_109.png,Image_109,10.3,12,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_110.png,Image_110,10.3,12,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_111.png,Image_111,10.3,36,F,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_112.png,Image_112,10.3,24,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_113.png,Image_113,12.9,24,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_114.png,Image_114,12.9,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_115.png,Image_115,10.3,48,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_116.png,Image_116,7.0,12,M,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_117.png,Image_117,12.4,48,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_118.png,Image_118,7.09,24,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_119.png,Image_119,9.6,24,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_120.png,Image_120,7.3,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_121.png,Image_121,9.6,36,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_122.png,Image_122,9.6,12,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_123.png,Image_123,8.1,24,M,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_124.png,Image_124,12.4,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_125.png,Image_125,8.4,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_126.png,Image_126,8.5,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_127.png,Image_127,8.9,36,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_128.png,Image_128,8.9,24,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_129.png,Image_129,12.0,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_130.png,Image_130,12.0,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_131.png,Image_131,12.0,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_132.png,Image_132,9.9,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_133.png,Image_133,12.0,12,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_134.png,Image_134,12.0,12,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_135.png,Image_135,12.5,36,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_136.png,Image_136,9.9,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_137.png,Image_137,12.0,24,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_138.png,Image_138,8.9,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_139.png,Image_139,9.9,36,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_140.png,Image_140,8.9,24,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_141.png,Image_141,8.95,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_142.png,Image_142,12.0,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_143.png,Image_143,12.5,60,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_144.png,Image_144,9.0,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_145.png,Image_145,12.5,60,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_146.png,Image_146,9.9,12,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_147.png,Image_147,12.1,60,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_148.png,Image_148,9.7,48,F,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_149.png,Image_149,9.9,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_150.png,Image_150,9.98,48,F,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_151.png,Image_151,12.7,24,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_152.png,Image_152,10.0,60,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_153.png,Image_153,10.1,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_154.png,Image_154,10.0,12,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_155.png,Image_155,10.1,60,M,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_156.png,Image_156,12.6,24,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_157.png,Image_157,12.8,48,M,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_158.png,Image_158,10.0,24,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_159.png,Image_159,10.1,12,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_160.png,Image_160,12.6,60,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_161.png,Image_161,10.2,12,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_162.png,Image_162,10.0,36,M,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_163.png,Image_163,10.2,12,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_164.png,Image_164,10.0,60,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_165.png,Image_165,12.8,24,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_166.png,Image_166,10.0,24,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_167.png,Image_167,10.2,12,F,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_168.png,Image_168,5.0,24,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_169.png,Image_169,11.1,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_170.png,Image_170,5.0,36,M,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_171.png,Image_171,7.1,36,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_172.png,Image_172,7.2,48,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_173.png,Image_173,11.4,12,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_174.png,Image_174,11.46,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_175.png,Image_175,11.05,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_176.png,Image_176,13.1,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_177.png,Image_177,10.4,48,M,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_178.png,Image_178,11.1,60,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_179.png,Image_179,3.4,24,M,1,Severe,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_180.png,Image_180,10.4,24,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_181.png,Image_181,4.0,12,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_182.png,Image_182,10.4,36,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_183.png,Image_183,4.2,24,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_184.png,Image_184,13.1,36,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_185.png,Image_185,13.1,11,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_186.png,Image_186,4.6,36,F,1,Severe,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_187.png,Image_187,10.4,12,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_188.png,Image_188,11.1,7,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_189.png,Image_189,13.2,12,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_190.png,Image_190,4.8,24,M,1,Severe,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_191.png,Image_191,13.2,60,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_192.png,Image_192,13.2,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_193.png,Image_193,10.4,48,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_194.png,Image_194,10.74,48,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_195.png,Image_195,13.1,24,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_196.png,Image_196,10.8,12,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_197.png,Image_197,13.1,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_198.png,Image_198,10.4,48,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_199.png,Image_199,10.4,24,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_200.png,Image_200,10.8,12,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_201.png,Image_201,10.4,48,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_202.png,Image_202,10.9,48,M,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_203.png,Image_203,10.8,12,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_204.png,Image_204,13.1,36,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_205.png,Image_205,13.2,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_206.png,Image_206,10.9,24,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_207.png,Image_207,13.2,24,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_208.png,Image_208,13.2,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_209.png,Image_209,10.9,36,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_210.png,Image_210,11.0,36,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_211.png,Image_211,13.2,60,M,0,Non-Anemic,Holy Family Hospital,Bono,Ghana
+images/Image_212.png,Image_212,11.0,60,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_213.png,Image_213,13.2,12,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_214.png,Image_214,10.4,60,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_215.png,Image_215,11.0,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_216.png,Image_216,10.4,60,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_217.png,Image_217,11.0,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_218.png,Image_218,13.2,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_219.png,Image_219,10.4,12,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_220.png,Image_220,10.41,24,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_221.png,Image_221,10.5,36,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_222.png,Image_222,13.2,36,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_223.png,Image_223,10.5,48,F,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_224.png,Image_224,13.2,48,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_225.png,Image_225,13.2,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_226.png,Image_226,10.5,48,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_227.png,Image_227,4.2,12,M,1,Severe,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_228.png,Image_228,6.1,36,F,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_229.png,Image_229,6.5,48,M,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_230.png,Image_230,4.4,24,M,1,Severe,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_231.png,Image_231,6.6,12,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_232.png,Image_232,6.9,24,M,1,Severe,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_233.png,Image_233,7.0,36,F,1,Moderate,Holy Family Hospital,Bono,Ghana
+images/Image_234.png,Image_234,5.1,48,F,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_235.png,Image_235,7.9,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_236.png,Image_236,5.4,12,F,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_237.png,Image_237,8.0,12,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_238.png,Image_238,5.4,24,M,1,Severe,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_239.png,Image_239,8.4,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_240.png,Image_240,5.5,24,F,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_241.png,Image_241,8.4,24,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_242.png,Image_242,5.9,12,M,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_243.png,Image_243,8.4,48,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_244.png,Image_244,6.0,12,F,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_245.png,Image_245,8.6,36,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_246.png,Image_246,6.5,12,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_247.png,Image_247,8.9,24,F,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_248.png,Image_248,11.3,24,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_249.png,Image_249,12.0,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_250.png,Image_250,6.7,12,M,1,Severe,Manhyia District Hospital,Ashanti,Ghana
+images/Image_251.png,Image_251,9.1,24,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_252.png,Image_252,9.1,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_253.png,Image_253,11.3,60,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_254.png,Image_254,6.9,12,M,1,Severe,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_255.png,Image_255,9.1,48,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_256.png,Image_256,6.9,24,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_257.png,Image_257,7.0,48,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_258.png,Image_258,9.1,6,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_259.png,Image_259,10.1,36,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_260.png,Image_260,7.0,12,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_261.png,Image_261,10.1,24,F,1,Mild,Holy Family Hospital,Bono,Ghana
+images/Image_262.png,Image_262,10.5,48,F,1,Mild,SDA Hospital,Bono,Ghana
+images/Image_263.png,Image_263,11.3,36,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_264.png,Image_264,7.0,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_265.png,Image_265,10.5,60,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_266.png,Image_266,7.0,24,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_267.png,Image_267,10.52,48,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_268.png,Image_268,7.0,36,F,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_269.png,Image_269,7.1,36,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_270.png,Image_270,7.1,36,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_271.png,Image_271,9.0,36,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_272.png,Image_272,9.0,48,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_273.png,Image_273,12.1,36,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_274.png,Image_274,9.5,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_275.png,Image_275,10.54,24,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_276.png,Image_276,12.02,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_277.png,Image_277,5.2,36,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_278.png,Image_278,7.1,60,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_279.png,Image_279,7.2,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_280.png,Image_280,11.0,24,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_281.png,Image_281,11.1,36,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_282.png,Image_282,11.0,48,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_283.png,Image_283,11.1,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_284.png,Image_284,3.1,36,M,1,Severe,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_285.png,Image_285,5.2,12,F,1,Severe,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_286.png,Image_286,11.4,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_287.png,Image_287,5.3,36,M,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_288.png,Image_288,11.0,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_289.png,Image_289,3.3,24,M,1,Severe,Manhyia District Hospital,Ashanti,Ghana
+images/Image_290.png,Image_290,5.7,36,F,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_291.png,Image_291,5.8,36,M,1,Severe,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_292.png,Image_292,11.0,48,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_293.png,Image_293,3.1,36,M,1,Severe,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_294.png,Image_294,5.9,12,M,1,Severe,Manhyia District Hospital,Ashanti,Ghana
+images/Image_295.png,Image_295,6.8,60,M,1,Severe,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_296.png,Image_296,7.1,36,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_297.png,Image_297,11.8,12,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_298.png,Image_298,11.4,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_299.png,Image_299,11.8,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_300.png,Image_300,8.0,24,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_301.png,Image_301,8.0,60,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_302.png,Image_302,11.8,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_303.png,Image_303,11.8,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_304.png,Image_304,8.0,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_305.png,Image_305,11.9,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_306.png,Image_306,8.1,24,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_307.png,Image_307,11.9,12,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_308.png,Image_308,8.0,24,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_309.png,Image_309,8.1,24,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_310.png,Image_310,8.06,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_311.png,Image_311,11.9,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_312.png,Image_312,11.9,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_313.png,Image_313,11.9,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_314.png,Image_314,9.9,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_315.png,Image_315,9.9,48,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_316.png,Image_316,6.1,24,F,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_317.png,Image_317,11.16,12,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_318.png,Image_318,6.8,12,F,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_319.png,Image_319,11.2,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_320.png,Image_320,8.6,12,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_321.png,Image_321,11.2,24,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_322.png,Image_322,8.7,60,F,1,Moderate,Holy Family Hospital,Bono,Ghana
+images/Image_323.png,Image_323,11.2,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_324.png,Image_324,8.7,60,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_325.png,Image_325,11.3,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_326.png,Image_326,8.7,60,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_327.png,Image_327,8.7,24,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_328.png,Image_328,10.2,48,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_329.png,Image_329,10.2,60,F,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_330.png,Image_330,10.5,60,M,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_331.png,Image_331,10.5,60,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_332.png,Image_332,10.6,10,M,1,Mild,SDA Hospital,Bono,Ghana
+images/Image_333.png,Image_333,10.7,12,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_334.png,Image_334,10.8,24,M,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_335.png,Image_335,3.3,12,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_336.png,Image_336,10.5,60,M,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_337.png,Image_337,12.4,60,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_338.png,Image_338,10.5,12,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_339.png,Image_339,12.1,12,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_340.png,Image_340,12.5,48,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_341.png,Image_341,12.2,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_342.png,Image_342,12.5,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_343.png,Image_343,13.6,12,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_344.png,Image_344,12.3,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_345.png,Image_345,13.3,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_346.png,Image_346,12.3,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_347.png,Image_347,13.3,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_348.png,Image_348,12.3,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_349.png,Image_349,13.3,48,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_350.png,Image_350,9.2,36,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_351.png,Image_351,13.3,48,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_352.png,Image_352,12.3,24,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_353.png,Image_353,13.3,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_354.png,Image_354,12.3,24,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_355.png,Image_355,13.4,12,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_356.png,Image_356,12.3,12,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_357.png,Image_357,13.4,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_358.png,Image_358,10.5,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_359.png,Image_359,12.3,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_360.png,Image_360,12.3,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_361.png,Image_361,13.4,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_362.png,Image_362,12.3,60,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_363.png,Image_363,13.5,6,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_364.png,Image_364,12.3,60,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_365.png,Image_365,13.6,36,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_366.png,Image_366,12.5,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_367.png,Image_367,13.5,60,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_368.png,Image_368,10.5,36,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_369.png,Image_369,10.5,48,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_370.png,Image_370,13.5,48,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_371.png,Image_371,13.5,60,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_372.png,Image_372,10.5,12,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_373.png,Image_373,13.5,36,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_374.png,Image_374,13.5,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_375.png,Image_375,13.5,24,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_376.png,Image_376,13.5,60,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_377.png,Image_377,10.5,12,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_378.png,Image_378,13.5,36,M,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_379.png,Image_379,13.6,60,F,0,Non-Anemic,SDA Hospital,Bono,Ghana
+images/Image_380.png,Image_380,13.6,36,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_381.png,Image_381,13.6,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_382.png,Image_382,13.6,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_383.png,Image_383,7.2,48,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_384.png,Image_384,9.0,60,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_385.png,Image_385,9.6,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_386.png,Image_386,9.6,12,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_387.png,Image_387,9.6,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_388.png,Image_388,9.6,48,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_389.png,Image_389,9.6,9,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_390.png,Image_390,9.6,24,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_391.png,Image_391,10.1,24,M,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_392.png,Image_392,10.1,24,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_393.png,Image_393,10.1,12,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_394.png,Image_394,12.8,24,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_395.png,Image_395,12.8,60,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_396.png,Image_396,10.1,24,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_397.png,Image_397,10.1,48,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_398.png,Image_398,10.2,36,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_399.png,Image_399,8.9,36,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_400.png,Image_400,8.9,60,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_401.png,Image_401,8.9,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_402.png,Image_402,8.9,12,M,1,Moderate,Holy Family Hospital,Bono,Ghana
+images/Image_403.png,Image_403,10.2,24,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_404.png,Image_404,12.8,60,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_405.png,Image_405,10.3,24,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_406.png,Image_406,10.3,12,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_407.png,Image_407,10.3,24,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_408.png,Image_408,10.3,24,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_409.png,Image_409,11.7,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_410.png,Image_410,11.7,36,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_411.png,Image_411,8.0,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_412.png,Image_412,8.0,12,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_413.png,Image_413,11.7,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_414.png,Image_414,11.7,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_415.png,Image_415,11.7,24,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_416.png,Image_416,11.7,12,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_417.png,Image_417,11.7,36,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_418.png,Image_418,11.7,12,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_419.png,Image_419,11.72,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_420.png,Image_420,11.8,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_421.png,Image_421,11.8,36,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_422.png,Image_422,11.8,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_423.png,Image_423,11.8,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_424.png,Image_424,11.8,24,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_425.png,Image_425,8.0,24,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_426.png,Image_426,11.8,48,M,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_427.png,Image_427,9.3,48,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_428.png,Image_428,10.6,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_429.png,Image_429,10.6,36,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_430.png,Image_430,13.6,48,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_431.png,Image_431,13.6,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_432.png,Image_432,13.6,12,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_433.png,Image_433,13.7,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_434.png,Image_434,13.7,60,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_435.png,Image_435,13.7,60,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_436.png,Image_436,13.8,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_437.png,Image_437,13.8,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_438.png,Image_438,10.6,36,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_439.png,Image_439,10.6,48,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_440.png,Image_440,13.8,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_441.png,Image_441,13.8,48,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_442.png,Image_442,10.6,11,F,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_443.png,Image_443,10.6,36,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_444.png,Image_444,10.64,48,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_445.png,Image_445,10.8,60,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_446.png,Image_446,10.8,12,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_447.png,Image_447,14.1,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_448.png,Image_448,10.8,36,M,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_449.png,Image_449,14.1,48,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_450.png,Image_450,14.2,12,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_451.png,Image_451,11.1,12,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_452.png,Image_452,12.1,12,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_453.png,Image_453,11.2,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_454.png,Image_454,12.1,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_455.png,Image_455,11.2,24,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_456.png,Image_456,12.1,12,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_457.png,Image_457,12.1,24,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_458.png,Image_458,12.15,48,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_459.png,Image_459,12.2,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_460.png,Image_460,9.2,12,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_461.png,Image_461,9.2,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_462.png,Image_462,12.5,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_463.png,Image_463,12.5,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_464.png,Image_464,12.5,48,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_465.png,Image_465,12.5,36,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_466.png,Image_466,12.6,36,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_467.png,Image_467,12.6,60,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_468.png,Image_468,12.7,24,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_469.png,Image_469,12.6,24,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_470.png,Image_470,12.6,48,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_471.png,Image_471,10.1,24,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_472.png,Image_472,12.7,24,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_473.png,Image_473,10.1,24,M,1,Mild,Holy Family Hospital,Bono,Ghana
+images/Image_474.png,Image_474,12.7,60,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_475.png,Image_475,12.8,60,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_476.png,Image_476,4.6,12,F,1,Severe,SDA Hospital,Bono,Ghana
+images/Image_477.png,Image_477,6.1,24,F,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_478.png,Image_478,6.1,12,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_479.png,Image_479,11.1,24,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_480.png,Image_480,5.0,12,F,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_481.png,Image_481,11.2,48,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_482.png,Image_482,6.3,60,F,1,Severe,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_483.png,Image_483,11.2,6,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_484.png,Image_484,6.3,12,M,1,Severe,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_485.png,Image_485,6.3,12,M,1,Severe,Holy Family Hospital,Bono,Ghana
+images/Image_486.png,Image_486,11.2,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_487.png,Image_487,6.4,24,M,1,Severe,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_488.png,Image_488,6.4,12,M,1,Severe,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_489.png,Image_489,8.9,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_490.png,Image_490,8.9,8,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_491.png,Image_491,12.0,36,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_492.png,Image_492,8.9,36,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_493.png,Image_493,12.1,24,F,0,Non-Anemic,Manhyia District Hospital,Ashanti,Ghana
+images/Image_494.png,Image_494,9.0,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_495.png,Image_495,9.1,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_496.png,Image_496,9.1,48,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_497.png,Image_497,9.1,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_498.png,Image_498,12.1,36,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_499.png,Image_499,9.1,12,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_500.png,Image_500,9.1,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_501.png,Image_501,9.1,48,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_502.png,Image_502,10.1,24,M,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_503.png,Image_503,10.2,12,M,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_504.png,Image_504,10.2,12,F,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_505.png,Image_505,10.3,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_506.png,Image_506,13.0,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_507.png,Image_507,13.0,60,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_508.png,Image_508,13.0,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_509.png,Image_509,10.3,36,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_510.png,Image_510,9.5,60,F,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_511.png,Image_511,9.6,12,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_512.png,Image_512,9.5,24,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_513.png,Image_513,9.6,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_514.png,Image_514,9.6,36,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_515.png,Image_515,9.6,48,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_516.png,Image_516,9.6,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_517.png,Image_517,12.3,12,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_518.png,Image_518,9.6,36,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_519.png,Image_519,9.5,36,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_520.png,Image_520,9.7,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_521.png,Image_521,9.5,60,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_522.png,Image_522,12.4,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_523.png,Image_523,9.5,24,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_524.png,Image_524,9.7,24,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_525.png,Image_525,9.5,12,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_526.png,Image_526,9.7,24,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_527.png,Image_527,9.7,24,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_528.png,Image_528,9.7,36,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_529.png,Image_529,12.4,24,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_530.png,Image_530,9.7,24,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_531.png,Image_531,12.3,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_532.png,Image_532,9.5,60,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_533.png,Image_533,9.6,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_534.png,Image_534,9.5,48,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_535.png,Image_535,9.7,60,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_536.png,Image_536,9.5,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_537.png,Image_537,9.7,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_538.png,Image_538,12.3,12,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_539.png,Image_539,9.6,24,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_540.png,Image_540,10.0,36,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_541.png,Image_541,10.0,36,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_542.png,Image_542,10.0,48,M,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_543.png,Image_543,12.6,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_544.png,Image_544,10.0,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_545.png,Image_545,10.0,12,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_546.png,Image_546,10.0,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_547.png,Image_547,10.0,24,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_548.png,Image_548,10.0,60,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_549.png,Image_549,12.6,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_550.png,Image_550,12.6,12,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_551.png,Image_551,12.6,24,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_552.png,Image_552,10.0,36,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_553.png,Image_553,12.6,60,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_554.png,Image_554,10.0,12,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_555.png,Image_555,10.0,12,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_556.png,Image_556,10.0,36,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_557.png,Image_557,10.0,12,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_558.png,Image_558,12.6,36,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_559.png,Image_559,12.6,36,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_560.png,Image_560,10.01,36,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_561.png,Image_561,12.6,36,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_562.png,Image_562,10.05,48,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_563.png,Image_563,10.06,36,M,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_564.png,Image_564,10.1,24,M,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_565.png,Image_565,10.1,12,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_566.png,Image_566,12.8,12,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_567.png,Image_567,10.2,12,F,1,Mild,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_568.png,Image_568,10.2,48,F,1,Mild,Manhyia District Hospital,Ashanti,Ghana
+images/Image_569.png,Image_569,10.3,48,F,1,Mild,SDA Hospital,Bono,Ghana
+images/Image_570.png,Image_570,12.1,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_571.png,Image_571,12.0,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_572.png,Image_572,9.0,36,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_573.png,Image_573,9.0,48,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_574.png,Image_574,9.1,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_575.png,Image_575,7.9,36,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_576.png,Image_576,11.6,60,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_577.png,Image_577,8.0,36,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_578.png,Image_578,11.9,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_579.png,Image_579,8.1,36,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_580.png,Image_580,8.9,36,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_581.png,Image_581,9.0,36,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_582.png,Image_582,9.2,36,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_583.png,Image_583,10.2,48,F,1,Mild,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_584.png,Image_584,10.2,12,F,1,Mild,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_585.png,Image_585,13.9,60,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_586.png,Image_586,9.6,36,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_587.png,Image_587,11.5,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_588.png,Image_588,11.5,24,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_589.png,Image_589,7.3,36,F,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_590.png,Image_590,11.5,60,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_591.png,Image_591,11.5,60,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_592.png,Image_592,11.52,36,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_593.png,Image_593,7.3,48,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_594.png,Image_594,7.4,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_595.png,Image_595,11.6,24,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_596.png,Image_596,7.5,60,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_597.png,Image_597,7.5,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_598.png,Image_598,7.5,36,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_599.png,Image_599,7.5,12,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_600.png,Image_600,11.6,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_601.png,Image_601,11.6,12,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_602.png,Image_602,7.6,36,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_603.png,Image_603,7.7,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_604.png,Image_604,11.6,60,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_605.png,Image_605,7.7,48,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_606.png,Image_606,7.7,48,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_607.png,Image_607,7.8,60,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_608.png,Image_608,7.8,12,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_609.png,Image_609,7.8,12,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_610.png,Image_610,7.8,12,F,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_611.png,Image_611,7.8,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_612.png,Image_612,7.8,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_613.png,Image_613,7.8,36,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_614.png,Image_614,7.89,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_615.png,Image_615,7.9,36,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_616.png,Image_616,7.9,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_617.png,Image_617,7.9,36,M,1,Moderate,Manhyia District Hospital,Ashanti,Ghana
+images/Image_618.png,Image_618,7.9,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_619.png,Image_619,6.9,7,M,1,Severe,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_620.png,Image_620,6.9,24,M,1,Severe,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_621.png,Image_621,7.1,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_622.png,Image_622,8.6,36,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_623.png,Image_623,8.6,36,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_624.png,Image_624,11.9,36,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_625.png,Image_625,8.8,12,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_626.png,Image_626,8.7,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_627.png,Image_627,8.7,36,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_628.png,Image_628,8.7,24,M,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_629.png,Image_629,8.8,12,M,1,Moderate,SDA Hospital,Bono,Ghana
+images/Image_630.png,Image_630,8.8,12,F,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_631.png,Image_631,9.0,36,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_632.png,Image_632,12.1,60,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_633.png,Image_633,9.2,12,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_634.png,Image_634,9.2,48,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_635.png,Image_635,9.2,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_636.png,Image_636,9.2,24,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_637.png,Image_637,9.2,24,F,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_638.png,Image_638,9.2,9,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_639.png,Image_639,9.2,24,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_640.png,Image_640,8.0,12,M,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_641.png,Image_641,8.0,24,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_642.png,Image_642,8.4,12,M,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_643.png,Image_643,8.4,48,M,1,Moderate,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_644.png,Image_644,8.5,36,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_645.png,Image_645,8.7,12,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_646.png,Image_646,9.0,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_647.png,Image_647,9.0,24,F,1,Moderate,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_648.png,Image_648,7.0,48,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_649.png,Image_649,7.0,24,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_650.png,Image_650,7.98,48,F,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_651.png,Image_651,11.9,36,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_652.png,Image_652,8.7,60,M,1,Moderate,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_653.png,Image_653,12.0,12,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_654.png,Image_654,12.0,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_655.png,Image_655,12.01,48,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_656.png,Image_656,9.0,12,M,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_657.png,Image_657,9.2,36,M,1,Moderate,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_658.png,Image_658,9.5,8,M,1,Moderate,Holy Family Hospital,Bono,Ghana
+images/Image_659.png,Image_659,10.1,36,F,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_660.png,Image_660,10.2,36,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_661.png,Image_661,12.9,60,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_662.png,Image_662,10.3,12,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_663.png,Image_663,13.1,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_664.png,Image_664,13.1,48,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_665.png,Image_665,10.6,12,M,1,Mild,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_666.png,Image_666,10.6,12,F,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_667.png,Image_667,10.6,36,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_668.png,Image_668,10.6,24,M,1,Mild,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_669.png,Image_669,10.7,60,M,1,Mild,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_670.png,Image_670,10.7,12,F,1,Mild,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_671.png,Image_671,12.1,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_672.png,Image_672,12.1,24,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_673.png,Image_673,12.1,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_674.png,Image_674,12.1,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_675.png,Image_675,9.7,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_676.png,Image_676,9.7,12,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_677.png,Image_677,11.9,36,F,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_678.png,Image_678,8.6,8,M,1,Moderate,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_679.png,Image_679,12.0,12,F,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_680.png,Image_680,8.7,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_681.png,Image_681,8.7,12,F,1,Moderate,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_682.png,Image_682,12.0,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_683.png,Image_683,8.7,12,F,1,Moderate,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_684.png,Image_684,13.9,60,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_685.png,Image_685,13.9,11,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_686.png,Image_686,13.9,48,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_687.png,Image_687,13.9,8,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_688.png,Image_688,13.9,48,F,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_689.png,Image_689,14.6,6,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_690.png,Image_690,14.6,12,M,0,Non-Anemic,Ejusu Government Hospital,Ashanti,Ghana
+images/Image_691.png,Image_691,14.6,10,M,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_692.png,Image_692,14.6,36,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_693.png,Image_693,14.8,24,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_694.png,Image_694,14.7,9,F,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_695.png,Image_695,14.8,9,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_696.png,Image_696,14.8,12,F,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_697.png,Image_697,14.8,12,M,0,Non-Anemic,Kintampo Municipal Hospital,Bono-East,Ghana
+images/Image_698.png,Image_698,14.9,12,M,0,Non-Anemic,Nkawie-Toase Government Hospital,Ashanti,Ghana
+images/Image_699.png,Image_699,14.9,48,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_700.png,Image_700,15.0,12,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_701.png,Image_701,15.0,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_702.png,Image_702,14.5,60,F,0,Non-Anemic,Sunyani Municipal Hospital,Bono,Ghana
+images/Image_703.png,Image_703,14.7,10,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_704.png,Image_704,14.3,12,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_705.png,Image_705,14.7,7,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_706.png,Image_706,12.8,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_707.png,Image_707,11.47,48,F,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana
+images/Image_708.png,Image_708,11.6,60,M,0,Non-Anemic,Komfo Anokye Teaching Hospital,Ashanti,Ghana
+images/Image_709.png,Image_709,12.1,48,M,0,Non-Anemic,Bolgatanga Regional Hospital,Upper East,Ghana
+images/Image_710.png,Image_710,11.7,24,M,0,Non-Anemic,Ahmadiyya Muslim Hospital,Bono-East,Ghana

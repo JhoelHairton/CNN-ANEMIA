@@ -1,0 +1,22 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# SDK local (especifico de cada maquina; Android Studio lo crea)
+local.properties
+
+# Artefactos de build
+*.apk
+*.aab
+release/
+
+# Keystore de FIRMA del APK (no confundir con el Android Keystore on-device de ADR 0004)
+*.jks
+*.keystore
+keystore.properties

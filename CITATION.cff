@@ -1,0 +1,106 @@
+cff-version: 1.2.0
+title: >-
+  Anemia CNN Provenance: Sistema móvil offline con CNN ligera
+  explicable y provenance criptográfico para clasificación de
+  anemia infantil por imagen conjuntival
+message: >-
+  If you use this software, please cite it using the metadata
+  from this file.
+type: software
+authors:
+  - given-names: Fran Franklin
+    family-names: Calizaya Apaza
+    email: francalizaya266@gmail.com
+    affiliation: >-
+      Universidad Peruana Unión, Facultad de Ingeniería y
+      Arquitectura, Escuela Profesional de Ingeniería de Sistemas
+  - given-names: Jhoel Hairton
+    family-names: Apaza Quispe
+    affiliation: >-
+      Universidad Peruana Unión, Facultad de Ingeniería y
+      Arquitectura, Escuela Profesional de Ingeniería de Sistemas
+identifiers:
+  - type: url
+    value: 'https://github.com/UPeU/anemia-cnn-provenance'
+    description: GitHub repository
+repository-code: 'https://github.com/UPeU/anemia-cnn-provenance'
+url: 'https://github.com/UPeU/anemia-cnn-provenance'
+abstract: >-
+  Sistema móvil offline para clasificación binaria de anemia
+  infantil a partir de imagen conjuntival, basado en CNN ligera
+  cuantizada (MobileNetV3-small + EfficientNetV2B0, ADR 0013) con
+  fusión tardía de metadatos clínicos (edad, género), XAI moderna
+  (HiResCAM + Integrated Gradients implementados en TensorFlow
+  nativo, ADR 0014; Quantus como evaluación complementaria),
+  provenance criptográfico per-device (ECDSA P-256 + Android
+  Keystore + FHIR Provenance R4) y evaluación estadística formal
+  (Cochran's Q + McNemar + Holm-Bonferroni) sobre partición
+  estratificada train/val/test (474/102/102, seed=42); la
+  validación cruzada estratificada 5-fold se documenta como
+  decisión y trabajo en curso (ADR 0019). Incluye además una
+  plataforma de usuarios con autenticación JWT y roles
+  jerárquicos para la web y la app (ADR 0018). Validado sobre el
+  dataset CP-AnemiC (710 imágenes pediátricas, Ghana, CC BY 4.0).
+  Entorno reproducible por semilla (seed=42) vía Docker con imagen
+  firmada por digest SHA-256. Como trabajo futuro se contempla un
+  estudio de usabilidad (SUS n>=12 + UMUX-Lite).
+keywords:
+  - anemia
+  - conjunctival image
+  - deep learning
+  - mobile health
+  - mhealth
+  - edge computing
+  - explainable AI
+  - XAI
+  - cryptographic provenance
+  - ECDSA
+  - FHIR
+  - tamper-evident audit log
+  - reproducible research
+  - Docker
+  - tesis
+  - UPeU
+  - Peru
+license: Apache-2.0
+license-url: 'https://www.apache.org/licenses/LICENSE-2.0'
+version: 0.1.0
+date-released: '2026-05-28'
+preferred-citation:
+  type: thesis
+  authors:
+    - given-names: Fran Franklin
+      family-names: Calizaya Apaza
+    - given-names: Jhoel Hairton
+      family-names: Apaza Quispe
+  title: >-
+    Sistema móvil offline con CNN ligera explicable y provenance
+    criptográfico para clasificación de anemia infantil por
+    imagen conjuntival: aplicación sobre el dataset CP-AnemiC
+    con fusión de metadatos clínicos y trazabilidad
+    FHIR-compatible
+  thesis-type: bachelor
+  institution:
+    name: Universidad Peruana Unión
+    city: Juliaca
+    region: Puno
+    country: PE
+  year: 2026
+references:
+  - type: article
+    authors:
+      - family-names: Appiahene
+        given-names: Peter
+      - family-names: Asare
+        given-names: Justice Williams
+      - family-names: Donkoh
+        given-names: Emmanuel T.
+    title: >-
+      CP-AnemiC: A conjunctival pallor dataset and benchmark
+      for anemia detection in children
+    year: 2023
+    journal: Medicine in Novel Technology and Devices
+    volume: 18
+    start: 100244
+    doi: 10.1016/j.medntd.2023.100244
+    notes: Primary dataset used in this work, CC BY 4.0

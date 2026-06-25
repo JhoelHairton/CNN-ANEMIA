@@ -1,0 +1,27 @@
+%% Diagrama 6: Casos de uso
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+graph TB
+    T[Tecnico de salud comunitario]
+    M[Medico investigador]
+    A[Administrador sistema]
+    R[Revisor academico]
+
+    UC1((Capturar imagen<br/>conjuntival))
+    UC2((Recibir clasificacion<br/>+ explicacion))
+    UC3((Generar PDF firmado))
+    UC4((Sincronizar registros))
+    UC5((Verificar integridad<br/>cadena))
+    UC6((Consultar dashboard<br/>agregado))
+    UC7((Exportar a FHIR R4))
+    UC8((Reproducir experimentos<br/>docker compose up))
+
+    T --> UC1
+    T --> UC2
+    T --> UC3
+    T --> UC4
+    A --> UC4
+    A --> UC5
+    M --> UC6
+    M --> UC7
+    R --> UC8

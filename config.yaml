@@ -1,0 +1,166 @@
+# Configuracion global del proyecto anemia-cnn-provenance (Ruta B)
+# Protocolo de Reproducibilidad del PPI sec 11
+# Cambios a este archivo deben acompañarse de un commit Conventional + ADR cuando aplique
+
+reproducibility:
+  seed: 42                      # Semilla global; NO cambiar
+  python_hash_seed: 42
+
+dataset:
+  name: "CP-AnemiC"
+  doi: "10.17632/m53vz6b7fx.1"
+  license: "CC BY 4.0"
+  attribution: "Appiahene, Asare, Donkoh (2023)"
+  total_images: 710
+  age_range_months: [6, 60]                               # el dataset real llega a 60 meses (AGE_BINS_EDGES top=61)
+  classes: ["no_anemia", "anemia"]
+  expected_distribution: { no_anemia: 286, anemia: 424 }  # distribucion REAL del metadata.csv (~60% anemia)
+  raw_path: "data/raw/cp-anemic"
+  processed_path: "data/processed"
+  partition_file: "data/processed/partition.json"
+  # Calcular tras descarga; ver scripts/verify_dataset.py
+  sha256_zip: null
+
+preprocessing:
+  image_size: [224, 224]
+  color_spaces: ["rgb", "hsv", "lab"]
+  quality_thresholds:
+    # ADR 0011: umbrales calibrados al dataset real CP-AnemiC.
+    # focus min: las 710 imagenes superan 100 (min observado 213).
+    # overexposure: p95 = 4.83% en el dataset.
+    # underexposure: 90 porque las imagenes incluyen parpado + pestanas oscuras;
+    # mediana real 73% (no son ROI recortada como en Fuentes-Beingolea 2025).
+    # FUGA RECONOCIDA (media ML/Metodologia): estos umbrales se calibraron mirando
+    # las estadisticas de TODAS las 710 imagenes (incluido el futuro test), lo que
+    # introduce una leve fuga hacia test. El efecto es menor (son umbrales de QC
+    # gruesos, no parametros del modelo) y se documenta como limitacion; lo correcto
+    # seria calibrarlos SOLO sobre el split de desarrollo. \TODO: recalibrar sobre
+    # train+val si se desea eliminar la fuga por completo.
+    laplacian_min: 100.0
+    overexposure_max_pct: 5.0
+    underexposure_max_pct: 90.0
+    conjunctiva_area_min_pct: 15.0
+  partition:
+    train_pct: 0.70
+    val_pct: 0.15
+    test_pct: 0.15
+    stratify_by: ["anemia", "gender"]  # ADR Ruta B: tambien por edad bineada
+  augmentation:
+    rotation_deg: 10
+    flip_horizontal: true
+    brightness_delta: 0.1
+    contrast_factor: 0.1
+    # NO augmentaciones que cambien color (alterarian hemoglobina)
+
+models:
+  architectures:
+    mobilenet_v3_small:
+      input_shape: [224, 224, 3]
+      include_preprocessing: true    # ADR 0012: normaliza interno; el pipeline entrega [0,255] crudo
+      pretrained: "imagenet"
+    efficientnet_v2b0:                 # ADR 0013: reemplaza Lite0 (TF1 Hub no fine-tuneable)
+      input_shape: [224, 224, 3]
+      include_preprocessing: true      # ADR 0012/0013: normaliza interno
+      pretrained: "imagenet"
+    baseline_cnn:
+      input_shape: [224, 224, 3]
+
+quantization:
+  # ADR 0007: INT4 movido a trabajo futuro
+  levels: ["fp32", "fp16", "int8"]
+  calibration_samples: 150
+
+training:
+  batch_size: 32
+  epochs_max: 50
+  early_stopping:
+    monitor: "val_auc"
+    patience: 10
+    mode: "max"
+  optimizer:
+    name: "adam"
+    learning_rate: 1.0e-4
+  loss: "binary_crossentropy"
+  metrics: ["accuracy", "auc"]
+
+fusion:
+  metadata_dims: 3                    # edad Z-score + genero one-hot (2 dims)
+  ablation_configs:
+    A0: { use_age: false, use_gender: false }   # baseline puro, sin rama metadata
+    A1: { use_age: true,  use_gender: false }
+    A2: { use_age: false, use_gender: true }
+    A3: { use_age: true,  use_gender: true }
+
+xai:
+  # ADR 0014: HiResCAM e Integrated Gradients implementados en TensorFlow NATIVO
+  # (no pytorch-grad-cam / Captum), para explicar el MISMO modelo Keras/TFLite desplegado.
+  # NOTA: estos valores son documentales; src/xai/run.py usa flags CLI (defaults equivalentes).
+  hirescam:
+    target_layer: "MobilenetV3small"  # mapa final del backbone (alimenta el GAP); ADR 0014
+  integrated_gradients:
+    n_steps: 64
+    baseline: "zero"
+  faithfulness:
+    metrics: ["deletion_auc", "insertion_auc", "sparseness"]   # nativas (RISE / Gini); OE4
+  pointing_game:
+    subset_size: 50                   # trabajo futuro (requiere mascaras de ROI / MedSAM)
+
+evaluation:
+  # Validacion cruzada estratificada REAL (C5/A6): IMPLEMENTADA en
+  # src/evaluation/consolidate.py:run_cross_validation, ejecutable via
+  #   python -m src.evaluation.run --cv --arch <arch> --color-space <cs>
+  # StratifiedKFold(n_splits, shuffle=True, random_state=seed) sobre el conjunto
+  # de desarrollo (train+val); el test holdout (partition.json["test"]) se reserva
+  # intacto. Estratifica por anemia y, si el n lo permite, tambien por age_bin/gender
+  # (fallback progresivo, ver _composite_stratify_labels). Reporta media +/- DE por fold.
+  # NOTA: la CV NO se ha ejecutado todavia; al correrla se generan los JSON reales.
+  cross_validation:
+    n_splits: 5
+    stratify_by: ["anemia", "age_bin", "gender"]
+  statistical_tests:
+    primary_alpha: 0.05
+    correction: "holm"                # ADR Ruta B: Holm-Bonferroni (no Bonferroni clasico)
+    multi_comparison_fdr: "bh"        # Benjamini-Hochberg alterno
+  power_analysis:
+    target_power: 0.80
+    # El MDE/potencia se RECALCULA POR FOLD tras ejecutar la validacion cruzada
+    # (el n por fold de validacion ~ |train+val| / n_splits, NO 142). El holdout
+    # actual reporta sobre n_test=102 (ver oe8_evaluation.json power_analysis:
+    # n_discordant~30,6; MDE prop=0,745). No fijar aqui un n/fold hasta la corrida.
+    expected_mde_h: 0.45              # placeholder a priori; reemplazar con el valor por fold real
+  sus:
+    min_participants: 12              # Sauro & Lewis 2016 (NO n=5)
+    spanish_version: "Salamanca-Hervas-2020"
+    complement: "UMUX-Lite"
+    benchmark_target: 70.0            # Hyzy 2022: DHAs 76.64 +/- 15.12
+
+deployment:
+  android:
+    min_sdk: 24
+    target_sdk: 34
+    sqlcipher_artifact: "net.zetetic:sqlcipher-android:4.6.1"  # ADR 0010
+    pdf_library: "org.apache.pdfbox:pdfbox-android:3.0+"        # ADR 0009 (no iText)
+  provenance:
+    algorithm: "ECDSA"                  # ADR 0004
+    curve: "secp256r1"                  # P-256
+    digest: "SHA-256"
+    keystore_alias: "anemia_device_key"
+    require_tee: true
+    fhir_version: "R4"                  # Provenance R4
+
+devices_benchmark:
+  devices:
+    - { gama: "baja", ram_gb: [2, 3], android: ">=7.0", price_pen: 800 }
+    - { gama: "media", ram_gb: [4, 4], android: ">=7.0", price_pen: 1500 }
+    - { gama: "alta", ram_gb: [6, 8], android: ">=7.0", price_pen: 3500 }
+  measurements:
+    iterations: 50
+    warmup_runs: 5                      # ADR Ruta B: warmup TFLite
+    metrics: ["latency_ms", "ram_mb_native", "battery_pct", "temperature_c"]
+
+ethics:
+  cei_required: true
+  use_secondary_data_declaration: true
+  disclaimer_required_in_ui: true
+  prohibit_terms: ["tamizaje", "diagnostico", "detecta anemia"]
+  recommended_terms: ["clasificacion binaria", "prototipo academico", "estudio computacional"]

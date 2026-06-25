@@ -1,0 +1,13 @@
+{
+  "age_mean": 31.407173,
+  "age_std": 16.524526,
+  "gender_categories": [
+    "M",
+    "F"
+  ],
+  "encoding": {
+    "age": "zscore = (age_months - age_mean) / age_std",
+    "gender": "one-hot [M, F]",
+    "note": "Android DEBE usar estos mean/std exactos (ADR 0004)."
+  }
+}

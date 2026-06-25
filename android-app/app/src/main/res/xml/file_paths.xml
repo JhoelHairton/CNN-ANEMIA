@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Rutas que el FileProvider expone como content:// para la captura por camara.
+
+  La camara escribe la foto a tamano COMPLETO en cache-app/captures/ y la app lee luego los bytes
+  ORIGINALES de ese archivo para calcular image_sha256 de forma reproducible (espejo de sha256_file
+  de Python, ADR 0003/0004). No se exponen rutas externas ni de usuario.
+-->
+<paths>
+    <cache-path name="captures" path="captures/" />
+</paths>

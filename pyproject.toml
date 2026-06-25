@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anemia-cnn-provenance"
+version = "0.1.0"
+description = "Sistema movil offline con CNN ligera explicable y provenance criptografico para anemia conjuntival"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10,<3.12"
+authors = [
+  { name = "Fran Franklin Calizaya Apaza", email = "francalizaya266@gmail.com" },
+  { name = "Jhoel Hairton Apaza Quispe" },
+]
+keywords = [
+  "anemia", "conjunctival", "deep-learning", "mhealth", "edge-computing",
+  "xai", "hirescam", "captum", "ecdsa", "fhir", "provenance",
+  "reproducible-research", "docker", "tesis", "upeu"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Homepage = "https://github.com/UPeU/anemia-cnn-provenance"
+Documentation = "https://github.com/UPeU/anemia-cnn-provenance/tree/main/docs"
+Issues = "https://github.com/UPeU/anemia-cnn-provenance/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  \.venv
+  | build
+  | dist
+  | data
+  | models
+  | notebooks
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 100
+known_first_party = ["src"]
+skip = ["data", "models", "notebooks", ".venv", "build"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra --strict-markers --strict-config"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "slow: marks tests as slow",
+  "gpu: marks tests that require GPU",
+  "integration: integration tests across services",
+]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["*/tests/*", "*/__init__.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+  "pragma: no cover",
+  "def __repr__",
+  "raise AssertionError",
+  "raise NotImplementedError",
+  "if __name__ == .__main__.:",
+]

@@ -1,0 +1,19 @@
+{
+  "csv_path": "data/raw/cp-anemic/metadata.csv",
+  "output_dir": "data/processed",
+  "n_total": 710,
+  "n_qc_passed": 678,
+  "n_train": 474,
+  "n_val": 102,
+  "n_test": 102,
+  "stratify_columns": [
+    "anemia",
+    "gender",
+    "age_bin"
+  ],
+  "seed": 42,
+  "files": {
+    "quality_report": "data/processed/quality_report.csv",
+    "partition": "data/processed/partition.json"
+  }
+}

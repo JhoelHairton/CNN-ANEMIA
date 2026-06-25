@@ -1,0 +1,59 @@
+{
+  "color_space": "rgb",
+  "seed": 42,
+  "n_test": 102,
+  "n_panels": 8,
+  "n_faithfulness": 20,
+  "ig_steps": 64,
+  "image_model": "models/mobilenet_v3_small_rgb_best.h5",
+  "fusion_model": "models/fusion_A3_rgb_best.h5",
+  "cam_target_layer": "MobilenetV3small",
+  "cam_faithfulness": {
+    "hirescam": {
+      "deletion_auc_mean": 0.477,
+      "insertion_auc_mean": 0.4203,
+      "sparseness_gini_mean": 0.3598
+    },
+    "gradcam": {
+      "deletion_auc_mean": 0.4769,
+      "insertion_auc_mean": 0.4201,
+      "sparseness_gini_mean": 0.3598
+    }
+  },
+  "ig_metadata": {
+    "importance_mean_abs": {
+      "edad": 0.014196918345987797,
+      "genero": 0.01110035553574562
+    },
+    "completeness_error_mean": 7.8e-05,
+    "ablation_delta_auc": {
+      "edad": 0.0259,
+      "genero": 0.007
+    },
+    "concordance_with_ablation": {
+      "ig_importance": {
+        "edad": 0.014196918345987797,
+        "genero": 0.01110035553574562
+      },
+      "ig_ranking": [
+        "edad",
+        "genero"
+      ],
+      "ablation_ranking": [
+        "edad",
+        "genero"
+      ],
+      "concordant": true
+    }
+  },
+  "panels": [
+    "results/figures/xai/xai_rgb_000.png",
+    "results/figures/xai/xai_rgb_001.png",
+    "results/figures/xai/xai_rgb_002.png",
+    "results/figures/xai/xai_rgb_003.png",
+    "results/figures/xai/xai_rgb_004.png",
+    "results/figures/xai/xai_rgb_005.png",
+    "results/figures/xai/xai_rgb_006.png",
+    "results/figures/xai/xai_rgb_007.png"
+  ]
+}

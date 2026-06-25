@@ -1,0 +1,208 @@
+name: CI Ruta B
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+# Cancelar runs anteriores si hay nuevos commits
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python-lint:
+    name: Lint Python
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+
+      - name: Install lint deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install black==24.4.2 isort==5.13.2 flake8==7.0.0
+
+      - name: Black
+        run: black --check src tests || (echo "Run: black src tests" && exit 1)
+
+      - name: isort
+        run: isort --check-only --profile black --line-length=100 src tests
+
+      - name: Flake8
+        run: flake8 src tests --max-line-length=100 --extend-ignore=E203,W503
+
+  python-tests:
+    name: Tests Python
+    runs-on: ubuntu-22.04
+    needs: python-lint
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: true }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+
+      - name: Install dependencies (CPU only)
+        run: |
+          python -m pip install --upgrade pip
+          # En CI usamos tensorflow CPU para velocidad
+          pip install tensorflow-cpu==2.15.0 numpy==1.26.4 \
+                      pandas==2.2.0 scipy==1.12.0 \
+                      scikit-learn==1.4.0 scikit-image==0.22.0 \
+                      opencv-python-headless==4.9.0.80 Pillow==10.2.0 \
+                      statsmodels==0.14.1 \
+                      pytest==8.0.2 pytest-cov==4.1.0 \
+                      pyyaml==6.0.1 python-dotenv==1.0.1
+
+      - name: Tests
+        env:
+          PYTHONHASHSEED: "42"
+        # --cov-fail-under=60: la CI FALLA si la cobertura de src/ baja del 60% (antes solo reportaba).
+        run: pytest tests/ -v --cov=src --cov-report=term-missing --cov-fail-under=60
+
+  docker-build:
+    name: Build Docker images
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build ml image (sin GPU para CI)
+        run: |
+          docker buildx build \
+            --build-arg BASE_IMAGE=tensorflow/tensorflow:2.15.0 \
+            -t anemia-ml:ci \
+            --cache-from type=gha \
+            --cache-to type=gha,mode=max \
+            --load .
+
+      - name: Build backend image
+        run: |
+          docker buildx build \
+            -t anemia-backend:ci \
+            --cache-from type=gha \
+            --cache-to type=gha,mode=max \
+            --load ./dashboard/backend
+
+      - name: Smoke test ml image
+        run: |
+          docker run --rm anemia-ml:ci python -c "import tensorflow as tf; assert tf.__version__.startswith('2.15'), 'Version incorrecta'; print('OK', tf.__version__)"
+
+  backend-tests:
+    name: Tests Backend (FastAPI + auth/RBAC + provenance)
+    runs-on: ubuntu-22.04
+    needs: python-lint
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-backend-${{ hashFiles('dashboard/backend/requirements.txt') }}
+
+      - name: Install backend dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # Dependencias reales del servicio (fastapi, sqlalchemy, jose, passlib[bcrypt], httpx, ...)
+          pip install -r dashboard/backend/requirements.txt
+          # pytest-cov no esta en requirements.txt; necesario para el umbral de cobertura.
+          pip install pytest-cov==4.1.0
+
+      - name: Install src package (las pruebas del backend importan src.provenance)
+        # El backend reutiliza la cripto de src/provenance (canonical/chain/keys). Se instala el
+        # paquete src en modo editable para que `import src.provenance...` resuelva en CI.
+        run: pip install -e .
+
+      - name: Tests backend
+        # PYTHONPATH cubre los DOS arboles de import: dashboard/backend (para `import app...`) y la
+        # raiz del repo (para `import src.provenance...`). working-directory deja el rootdir de pytest
+        # en el repo, pero pytest no agrega el CWD a sys.path cuando pyproject define `pythonpath`,
+        # por eso 'app' debe ir explicito. conftest.py fija SQLite en /tmp antes de importar la app.
+        working-directory: dashboard/backend
+        env:
+          PYTHONHASHSEED: "42"
+          PYTHONPATH: ${{ github.workspace }}/dashboard/backend:${{ github.workspace }}
+        run: pytest app/tests -v
+
+  frontend:
+    name: Build Frontend (React + Vite)
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: dashboard/frontend/package-lock.json
+
+      - name: Install dependencies (npm ci, reproducible)
+        # npm ci exige package-lock.json versionado (ver hallazgo A9) y reproduce el arbol exacto.
+        working-directory: dashboard/frontend
+        run: npm ci
+
+      - name: Build
+        working-directory: dashboard/frontend
+        run: npm run build
+
+  android:
+    name: Lint Android (assemble-light)
+    runs-on: ubuntu-22.04
+    # No-bloqueante: el toolchain movil (SDK + gradle sin wrapper versionado) es pesado/fragil; se
+    # ejecuta para SURFACE-ar regresiones de OE5/OE6 (lint visible) sin frenar los checks requeridos.
+    # Cuando se versione el gradlew wrapper, puede pasarse a bloqueante y a assembleDebug.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v3
+
+      - name: Generar wrapper de Gradle (no esta versionado)
+        working-directory: android-app
+        run: gradle wrapper --gradle-version 8.13
+
+      - name: Lint Android (:app:lintDebug)
+        working-directory: android-app
+        run: ./gradlew :app:lintDebug --no-daemon --stacktrace
+
+  markdown-lint:
+    name: Lint Markdown
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install -g markdownlint-cli
+      - run: |
+          markdownlint --disable=MD013 MD033 MD041 --ignore docs/decisions/_template.md docs/ README.md

@@ -1,0 +1,19 @@
+%% Diagrama 8: Estados — Lifecycle de un ProvenanceBlock
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+stateDiagram-v2
+    [*] --> Created : nueva prediccion
+    Created --> Hashed : SHA-256(JSON canonico)
+    Hashed --> Signed : ECDSA Android Keystore
+    Signed --> Stored : INSERT SQLCipher
+    Stored --> PendingSync : esperando conectividad
+    PendingSync --> Syncing : POST /api/sync
+    Syncing --> Synced : 200 OK backend
+    Syncing --> Failed : 400/500 backend
+    Failed --> PendingSync : retry exponencial
+    Synced --> Verified : auditoria server-side
+    Verified --> Archived : politica retencion
+    Archived --> [*]
+
+    Synced --> Tampered : alteracion detectada
+    Tampered --> [*]

@@ -1,0 +1,26 @@
+%% Diagrama 4: Secuencia — Verificación servidor (sync diferido)
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+sequenceDiagram
+    participant APP as App Android
+    participant API as Backend FastAPI
+    participant V as ECDSAVerifier
+    participant M as MerkleValidator
+    participant DB as PostgreSQL
+
+    APP->>APP: detectar conectividad
+    APP->>APP: armar batch + Merkle root
+    APP->>APP: firmar Merkle root
+    APP->>API: POST /api/sync [bloques + signatures + merkle]
+    API->>V: verificar firmas individuales
+    V->>V: cargar clave publica device
+    V->>V: ECDSA.verify(sig, JSON canonico, pubkey)
+    V-->>API: validez por bloque
+    API->>M: verificar Merkle root
+    M-->>API: integridad batch
+    alt todas las firmas validas
+        API->>DB: INSERT bloques verificados
+        API-->>APP: 200 OK {verified: N}
+    else firma invalida
+        API-->>APP: 400 BadRequest {invalid: [idx]}
+    end

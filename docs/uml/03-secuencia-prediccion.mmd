@@ -1,0 +1,30 @@
+%% Diagrama 3: Secuencia — Predicción + Provenance
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+sequenceDiagram
+    actor T as Tecnico Salud
+    participant UI as App UI
+    participant CAM as CameraX
+    participant CLF as AnemiaClassifier
+    participant CAM2 as HiResCAM Module
+    participant KS as Android Keystore
+    participant DB as SQLCipher
+    participant PDF as PDFBox
+
+    T->>UI: Inicia captura
+    UI->>CAM: capturarRafaga(3)
+    CAM-->>UI: 3 Bitmap
+    UI->>UI: seleccionarMejor(laplaciano)
+    UI->>CLF: predict(image, edad, genero)
+    CLF->>CLF: preprocesar uint8
+    CLF->>CLF: TFLite Interpreter run
+    CLF-->>UI: probabilidad
+    UI->>CAM2: generarMapa(image, model)
+    CAM2-->>UI: heatmap PNG
+    UI->>UI: crearBloque(hash, pred, ts, deviceId)
+    UI->>KS: firmar(JSON canonico)
+    KS-->>UI: signature ECDSA
+    UI->>DB: INSERT bloque + signature
+    UI->>PDF: generarReporte(img, heatmap, hash)
+    PDF-->>UI: PDF firmado PAdES
+    UI-->>T: Mostrar resultado + QR

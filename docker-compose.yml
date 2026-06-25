@@ -1,0 +1,101 @@
+name: anemia-cnn-provenance
+
+services:
+  ml:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: anemia-ml:0.1.0
+    container_name: anemia_ml
+    volumes:
+      - ./src:/workspace/src
+      - ./data/raw:/workspace/data/raw:ro       # dataset crudo protegido (solo lectura)
+      - ./data/processed:/workspace/data/processed  # artefactos generados (partition, contrato)
+      - ./models:/workspace/models
+      - ./results:/workspace/results
+      - ./notebooks:/workspace/notebooks
+      - ./tests:/workspace/tests
+      - ./pyproject.toml:/workspace/pyproject.toml
+      - ./config.yaml:/workspace/config.yaml:ro
+    environment:
+      - PYTHONHASHSEED=42
+      - TF_CPP_MIN_LOG_LEVEL=2
+      - JUPYTER_TOKEN=ruta_b_dev
+    ports:
+      - "8888:8888"  # Jupyter Lab
+      - "6006:6006"  # TensorBoard
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./dashboard/backend
+      dockerfile: Dockerfile
+    image: anemia-backend:0.1.0
+    container_name: anemia_backend
+    volumes:
+      - ./dashboard/backend:/app
+      - ./src:/app/src:ro    # provenance single-source (OE6) reusado por el backend (OE7)
+    environment:
+      - DATABASE_URL=postgresql://anemia:${DB_PASSWORD:-changeme}@db:5432/anemia
+      - JWT_SECRET=${JWT_SECRET:-change_me_in_production}
+      - FHIR_BASE=http://localhost:8000/fhir
+      - PYTHONHASHSEED=42
+      - PYTHONPATH=/app
+    # env_file opcional: en un clon limpio aun no existe .env (esta en .gitignore por
+    # seguridad). Las variables clave ya tienen defaults ${VAR:-...} arriba, asi que el
+    # arranque no debe abortar si falta. required:false necesita Compose v2.24+.
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./dashboard/frontend
+      dockerfile: Dockerfile
+    image: anemia-frontend:0.1.0
+    container_name: anemia_frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  db:
+    image: postgres:15-alpine
+    container_name: anemia_db
+    environment:
+      - POSTGRES_DB=anemia
+      - POSTGRES_USER=anemia
+      - POSTGRES_PASSWORD=${DB_PASSWORD:-changeme}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./dashboard/backend/migrations:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U anemia -d anemia"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+    driver: local
+
+networks:
+  default:
+    name: anemia_net

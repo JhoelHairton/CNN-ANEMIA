@@ -1,0 +1,23 @@
+%% Diagrama 7: Actividad — Flujo end-to-end
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+flowchart TD
+    Start([Inicio]) --> Capture[Capturar 3 fotos]
+    Capture --> QC{Calidad OK?<br/>laplaciano >= 100}
+    QC -->|No| Capture
+    QC -->|Si| Infer[Inferencia TFLite INT8]
+    Infer --> XAI[Generar HiResCAM]
+    XAI --> Block[Crear ProvenanceBlock]
+    Block --> Sign[Firmar con ECDSA<br/>Android Keystore]
+    Sign --> Store[Guardar SQLCipher]
+    Store --> PDF[Generar PDF firmado]
+    PDF --> Show[Mostrar resultado al tecnico]
+    Show --> Online{Hay conectividad?}
+    Online -->|Si| Sync[POST /api/sync]
+    Sync --> Verify{Backend verifica<br/>ECDSA + Merkle}
+    Verify -->|OK| Mark[Marcar como synced]
+    Verify -->|Falla| Retry[Reintentar luego]
+    Online -->|No| Pending[Queda como pending]
+    Mark --> End([Fin])
+    Retry --> End
+    Pending --> End

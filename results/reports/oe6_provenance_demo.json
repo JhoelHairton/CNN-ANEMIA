@@ -1,0 +1,152 @@
+{
+  "device_id": "device-demo-001",
+  "model_id": "mobilenet_v3_small_rgb_int8",
+  "model_sha256": "f58583a229d71e9343564894436cd00fa40278ce4cd03c97deb5d14d7e2324ea",
+  "n_records": 5,
+  "submissions": [
+    {
+      "accepted": true,
+      "index": 0,
+      "block_hash": "6aeb806fff6542d50973740f9fcc6561a59e8ad22afe45db6ccb06d84f7e73e5",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "index": 1,
+      "block_hash": "573219d41caf53c5c75856af7ff27a236a83991848e9e6c995f6ab1b8d83627f",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "index": 2,
+      "block_hash": "a2a022d8a0407a5e408b20ea844a0b81d85a9870e2737270894fc5fb2f30fab7",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "index": 3,
+      "block_hash": "f70237ca1432f8a59066d84b42aa33b33240a208508b8b03fe28bf9a6fdc1cf9",
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "index": 4,
+      "block_hash": "f1f7629c24e6aef00bd1a25455fe17c8323bc1d0c627598c7bd5a0e3cca7feec",
+      "reason": null
+    }
+  ],
+  "chain_verification": {
+    "valid": true,
+    "n_blocks": 5,
+    "errors": [],
+    "first_invalid_index": null
+  },
+  "tamper_demo": {
+    "altered_field": "record.prediction (bloque 1)",
+    "valid_after_tamper": false,
+    "errors": [
+      "[bloque 1] block_hash no coincide (record alterado)",
+      "[bloque 1] firma ECDSA invalida (no-repudiation: alterado)"
+    ]
+  },
+  "non_repudiation_demo": {
+    "attack": "alterar record + recalcular block_hash (sin clave privada)",
+    "valid_after_forge": false,
+    "errors": [
+      "[bloque 1] firma ECDSA invalida (no-repudiation: alterado)",
+      "[bloque 2] prev_hash roto (enlace de cadena invalido)"
+    ]
+  },
+  "fhir_provenance_sample": {
+    "resourceType": "Provenance",
+    "id": "a6bda100-4160-44e2-a837-6dab82cafa53",
+    "meta": {
+      "profile": [
+        "https://github.com/UPeU/anemia-cnn-provenance/fhir/StructureDefinition/AnemiaProvenance"
+      ]
+    },
+    "target": [
+      {
+        "reference": "Observation/a6bda100-4160-44e2-a837-6dab82cafa53",
+        "display": "Clasificacion de anemia (anemia, p=0.746560)"
+      }
+    ],
+    "recorded": "2026-05-30T22:34:26Z",
+    "agent": [
+      {
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+              "code": "author",
+              "display": "Author"
+            }
+          ]
+        },
+        "who": {
+          "identifier": {
+            "system": "urn:anemia:device",
+            "value": "device-demo-001"
+          }
+        }
+      }
+    ],
+    "entity": [
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "system": "urn:anemia:image-sha256",
+            "value": "89097840724fc79b13bb6cdf3dff3b4571b21fb1438a67c646f79cbeba39bef8"
+          },
+          "display": "Imagen conjuntival (hash SHA-256)"
+        }
+      },
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "system": "urn:anemia:model",
+            "value": "mobilenet_v3_small_rgb_int8@f58583a229d71e9343564894436cd00fa40278ce4cd03c97deb5d14d7e2324ea"
+          },
+          "display": "Modelo TFLite (id@sha256)"
+        }
+      }
+    ],
+    "signature": [
+      {
+        "type": [
+          {
+            "system": "urn:iso-astm:E1762-95:2013",
+            "code": "1.2.840.10045.4.3.2",
+            "display": "ecdsa-with-SHA256"
+          }
+        ],
+        "when": "2026-05-30T22:34:26Z",
+        "who": {
+          "identifier": {
+            "system": "urn:anemia:device",
+            "value": "device-demo-001"
+          }
+        },
+        "sigFormat": "application/octet-stream",
+        "data": "MEUCIQC2aupeWI5odRbbYLs8n4WTV3BYTssI4HiT/ToHKHXVJwIgbkxRvsZJ76HNPJA4jlpt/PFGovi/+2/XIEcCESvuwu0="
+      }
+    ],
+    "extension": [
+      {
+        "url": "https://github.com/UPeU/anemia-cnn-provenance/fhir/StructureDefinition/blockIndex",
+        "valueInteger": 0
+      },
+      {
+        "url": "https://github.com/UPeU/anemia-cnn-provenance/fhir/StructureDefinition/prevHash",
+        "valueString": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "url": "https://github.com/UPeU/anemia-cnn-provenance/fhir/StructureDefinition/blockHash",
+        "valueString": "6aeb806fff6542d50973740f9fcc6561a59e8ad22afe45db6ccb06d84f7e73e5"
+      }
+    ]
+  },
+  "contract_path": "data/processed/provenance_contract.json"
+}

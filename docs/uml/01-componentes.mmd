@@ -1,0 +1,23 @@
+%% Diagrama 1: Componentes (arquitectura general)
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+%% Renderizar con Obsidian Mermaid plugin o GitHub markdown
+
+graph TB
+    subgraph DOCK["Plano dockerizado"]
+        ML["Servicio ml<br/>TensorFlow 2.15<br/>HiResCAM + Quantus"]
+        BE["Servicio backend<br/>FastAPI<br/>ECDSA verify<br/>FHIR R4 export"]
+        DB[("Servicio db<br/>PostgreSQL 15")]
+    end
+
+    subgraph NATIVE["Plano nativo Android"]
+        APP["App AnemiaScreening<br/>Kotlin + CameraX<br/>TFLite INT8<br/>SQLCipher 4.6+<br/>Keystore ECDSA"]
+    end
+
+    subgraph WEBFE["Frontend"]
+        WEB["Dashboard React<br/>Recharts + Axios"]
+    end
+
+    APP -->|sync HTTP/JSON| BE
+    BE -->|JDBC| DB
+    WEB -->|REST API| BE
+    ML -->|build .tflite| APP

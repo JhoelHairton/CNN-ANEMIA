@@ -1,0 +1,26 @@
+%% Diagrama 2: Despliegue
+%% Proyecto: anemia-cnn-provenance (Ruta B)
+
+graph LR
+    subgraph DEV["Laptop Persona A"]
+        H1[Docker Engine]
+        H1 --> C1["anemia-ml:0.1.0<br/>GPU NVIDIA T4"]
+        H1 --> C2["anemia-backend:0.1.0"]
+        H1 --> C3["postgres:15-alpine"]
+    end
+
+    subgraph PHONE["Smartphone gama media"]
+        H2["Android 9+"]
+        H2 --> A1["App Kotlin APK"]
+        A1 --> A2[("SQLCipher 4.6")]
+        A1 --> A3["Android Keystore TEE"]
+    end
+
+    subgraph BROWSER["Navegador"]
+        BR["Chrome/Firefox"]
+        BR --> DASH["Dashboard React"]
+    end
+
+    A1 -.->|"sync diferido<br/>POST /api/sync"| C2
+    DASH -.->|HTTPS| C2
+    C2 --> C3

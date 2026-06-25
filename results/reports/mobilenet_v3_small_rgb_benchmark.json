@@ -1,0 +1,80 @@
+{
+  "run_name": "mobilenet_v3_small_rgb",
+  "arch": "mobilenet_v3_small",
+  "color_space": "rgb",
+  "seed": 42,
+  "params": {
+    "total": 939697,
+    "trainable": 915473,
+    "non_trainable": 24224
+  },
+  "best_val_auc": 0.9041666388511658,
+  "best_epoch": 13,
+  "quantization": {
+    "fp32": {
+      "size_mb": 3.5753326416015625,
+      "io": "float32"
+    },
+    "fp16": {
+      "size_mb": 1.840911865234375,
+      "io": "float32"
+    },
+    "int8": {
+      "size_mb": 1.1756134033203125,
+      "io": "uint8"
+    }
+  },
+  "test_metrics": [
+    {
+      "model_name": "mobilenet_v3_small_rgb",
+      "quant_level": "fp32",
+      "size_mb": 3.575,
+      "accuracy": 0.7843,
+      "f1": 0.8382,
+      "auc": 0.8191,
+      "latency_ms_mean": 1.407,
+      "latency_ms_std": 0.081,
+      "latency_ms_p95": 1.594,
+      "confusion": {
+        "tn": 23,
+        "fp": 15,
+        "fn": 7,
+        "tp": 57
+      }
+    },
+    {
+      "model_name": "mobilenet_v3_small_rgb",
+      "quant_level": "fp16",
+      "size_mb": 1.841,
+      "accuracy": 0.7843,
+      "f1": 0.8382,
+      "auc": 0.8187,
+      "latency_ms_mean": 1.26,
+      "latency_ms_std": 0.019,
+      "latency_ms_p95": 1.291,
+      "confusion": {
+        "tn": 23,
+        "fp": 15,
+        "fn": 7,
+        "tp": 57
+      }
+    },
+    {
+      "model_name": "mobilenet_v3_small_rgb",
+      "quant_level": "int8",
+      "size_mb": 1.176,
+      "accuracy": 0.598,
+      "f1": 0.6306,
+      "auc": 0.6303,
+      "latency_ms_mean": 5.361,
+      "latency_ms_std": 0.113,
+      "latency_ms_p95": 5.565,
+      "confusion": {
+        "tn": 26,
+        "fp": 12,
+        "fn": 29,
+        "tp": 35
+      }
+    }
+  ]
+}

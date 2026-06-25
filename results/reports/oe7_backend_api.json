@@ -1,0 +1,43 @@
+{
+  "objetivo": "OE7 — backend FastAPI que expone el provenance criptografico (OE6) por HTTP con persistencia Postgres",
+  "stack": {
+    "framework": "FastAPI 0.110 + uvicorn",
+    "orm": "SQLAlchemy 2.0",
+    "db": "PostgreSQL 15 (docker-compose, volumen pgdata)",
+    "cripto": "reusa src/provenance (ECDSA P-256, cadena tamper-evident, FHIR R4); verificacion = verify_block_for_append (single-source con OE6)"
+  },
+  "endpoints": [
+    {"metodo": "GET",  "ruta": "/healthz", "desc": "liveness"},
+    {"metodo": "GET",  "ruta": "/readyz", "desc": "readiness (verifica conexion a Postgres)"},
+    {"metodo": "GET",  "ruta": "/version", "desc": "metadata del build"},
+    {"metodo": "POST", "ruta": "/api/devices", "desc": "enrolar clave publica del dispositivo (ADR 0004)"},
+    {"metodo": "POST", "ruta": "/api/provenance", "desc": "enviar bloque firmado: verifica firma+enlace+hash y guarda (append-only)"},
+    {"metodo": "GET",  "ruta": "/api/provenance/{device_id}", "desc": "cadena completa del dispositivo"},
+    {"metodo": "GET",  "ruta": "/api/provenance/{device_id}/verify", "desc": "re-verifica toda la cadena"},
+    {"metodo": "GET",  "ruta": "/api/provenance/{device_id}/{index}/fhir", "desc": "recurso FHIR Provenance R4 del bloque"},
+    {"metodo": "GET",  "ruta": "/api/stats", "desc": "conteos (devices, blocks)"}
+  ],
+  "validacion": {
+    "tests_integracion": "11/11 (dashboard/backend/app/tests, TestClient + SQLite)",
+    "smoke_http_en_vivo": {
+      "enroll": "201",
+      "submit_b0_b1_b2": "201 accepted (persistido en Postgres)",
+      "get_chain": "3 bloques",
+      "verify": "valid=true, errors=[]",
+      "tamper_submit": "422 hash_mismatch (rechazado sobre HTTP)",
+      "fhir": "Provenance R4",
+      "readyz": "ok (Postgres conectado)"
+    }
+  },
+  "codigos_http": {
+    "201": "enroll / submit aceptado",
+    "400": "clave publica invalida",
+    "404": "dispositivo no enrolado / bloque inexistente",
+    "422": "bloque rechazado (bad_index | broken_link | hash_mismatch | bad_signature)"
+  },
+  "notas": [
+    "El backend NO reimplementa cripto: orquesta la logica validada de src/provenance (montada via volumen, single-source).",
+    "Esquema creado con create_all al arrancar; Alembic queda como trabajo futuro.",
+    "La app Android (OE5) implementara el mismo contrato (data/processed/provenance_contract.json) y consumira estos endpoints."
+  ]
+}

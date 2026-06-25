@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ojo estilizado: circulo blanco (esclerotica) + centro rojo (conjuntiva/anemia) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,54 a26,26 0 1,1 52,0 a26,26 0 1,1 -52,0 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M42,54 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0 Z" />
+</vector>

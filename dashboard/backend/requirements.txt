@@ -1,0 +1,26 @@
+# Requirements del servicio backend - Ruta B
+# OE7: FastAPI + verificacion ECDSA + FHIR R4
+
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+pydantic-settings==2.2.1
+
+# Base de datos
+sqlalchemy==2.0.27
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Criptografia (ADR 0004: verificacion ECDSA P-256 server-side)
+cryptography==42.0.4
+
+# Utilidades
+python-multipart==0.0.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.0.2
+pytest-asyncio==0.23.5
+httpx==0.27.0

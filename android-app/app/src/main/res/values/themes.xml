@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema base XML (NoActionBar). Material 3 real lo aplica Compose (AnemiaAppTheme). -->
+    <style name="Theme.AnemiaApp" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

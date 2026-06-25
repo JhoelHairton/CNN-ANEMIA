@@ -1,0 +1,56 @@
+# Requirements del servicio ml - Ruta B
+# Generado para tesis UPeU 2026: anemia-cnn-provenance
+# Pin de versiones para reproducibilidad bit-exact
+
+# Core ML (TensorFlow ya viene en la imagen base; declarado por trazabilidad)
+tensorflow==2.15.0
+tensorflow-hub==0.16.1
+
+# NumPy: TF 2.15 NO es compatible con NumPy 2.x
+numpy==1.26.4
+
+# Data
+pandas==2.2.0
+scipy==1.12.0
+openpyxl==3.1.2          # leer Excel del CP-AnemiC original
+
+# Vision
+opencv-python==4.9.0.80
+scikit-image==0.22.0
+Pillow==10.2.0
+
+# ML utilities
+scikit-learn==1.4.0
+statsmodels==0.14.1
+pingouin==0.5.4
+
+# Visualizacion
+matplotlib==3.8.3
+seaborn==0.13.2
+
+# XAI (ADR 0005 + ADR 0006): HiResCAM + Captum Integrated Gradients + Quantus
+# Requieren torch en CPU; no entrenamos con torch, solo inferencia XAI
+torch==2.2.0 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.17.0 --index-url https://download.pytorch.org/whl/cpu
+grad-cam==1.5.0
+captum==0.7.0
+quantus==0.5.3
+
+# Notebooks
+jupyterlab==4.1.0
+ipywidgets==8.1.2
+
+# Testing y calidad
+pytest==8.0.2
+pytest-cov==4.1.0
+black==24.4.2
+isort==5.13.2
+flake8==7.0.0
+
+# Configuracion
+pyyaml==6.0.1
+python-dotenv==1.0.1
+tqdm==4.66.2
+
+# Tracking experimentos (opcional)
+# wandb==0.16.5
